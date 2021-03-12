@@ -1,5 +1,3 @@
-# Open Computers API
-
 ## Introduction
 
 The [OpenComputers](https://www.curseforge.com/minecraft/mc-mods/opencomputers) api provides a simple interfacing API to access a signal controller. A signal controller can then handle exactly one Signal which has to be linked to it.
