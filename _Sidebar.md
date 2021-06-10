@@ -1,11 +1,11 @@
 # Wiki
 ### [Home](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki)
-# Blocks and Items
+## Blocks and Items
 ### Signal-Placer
 ### Signalplate-Placer
 ### Linking Tool
 ### Signal-Controller
-# OpenComputers Integration
+## OpenComputers Integration
 ### [OpenComputers API](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/OpenComputers-API)
 ### Open Computers Tutorial
 ### Code-Examples
