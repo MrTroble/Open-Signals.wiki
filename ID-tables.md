@@ -1,7 +1,7 @@
 ## Introduction
 Here you can find the integer IDs for the signals.
 
-because there is no real logic behind the assignment of the IDs, all signal aspects are listed here once.
+Because there is no real logic behind the assignment of the IDs, all signal aspects are listed here once.
 
 ## Main and Distant signals (HV)
 
