@@ -7,4 +7,4 @@
 # OpenComputers Integration
 ### [OpenComputers API](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/OpenComputers-API)
 ### Code-Examples
-### Signal Type and State IDs
+### ID tables
