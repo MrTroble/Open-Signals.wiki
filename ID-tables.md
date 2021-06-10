@@ -1,6 +1,8 @@
 ## Introduction
 Here you can find the integer IDs for the signals.
 
+because there is no real logic behind the assignment of the IDs, all signal aspects are listed here once.
+
 ## Main and Distant signals (HV)
 
 **type** | **type Int** | **type** | **type Int** | **type** | **type Int** | **type** | **type Int** | **type** | **type Int** | **type** | **type Int** | **type** | **type Int** |
@@ -53,3 +55,11 @@ malfunction | 6 |  |  |  |  | F | 6 |  |  |
  |  |  |  |  |  |  | Zs6 | 42 |  |  | 
  |  |  |  |  |  |  | Zs8 | 43 |  |  | 
  |  |  |  |  |  |  | Zs13 | 44 |  |  | 
+
+## Combination signals (Ks)
+
+## Main light and distant signals (Hl)
+
+## Shouting signals (RA)
+
+## Traffic and tram signals
