@@ -2,7 +2,7 @@
 ### [Home](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki)
 ## Blocks and Items
 ### [Signal-Placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Placer)
-### Signalplate-Placer
+### [Signalplate-Placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalplate-Placer)
 ### [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool)
 ### Signal-Controller
 ## OpenComputers Integration
