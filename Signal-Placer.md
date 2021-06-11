@@ -1,6 +1,6 @@
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal.PNG)
 
-With the signal-placer item, you can create a signal of your choice and then place it in the world. In addition to the signals, there are also signs in this mod, which are created with the [signalplate-placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalplate-Placer) item.
+With the **signal-placer** item, you can create a signal of your choice and then place it in the world. In addition to the signals, there are also signs in this mod, which are created with the [signalplate-placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalplate-Placer) item.
 
 ## GUI
 
