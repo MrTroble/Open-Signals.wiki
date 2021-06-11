@@ -1,1 +1,25 @@
-WIP
+![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal.PNG)
+
+With the signal-placer item, you can create a signal of your choice and then place it in the world. In addition to the signals, there are also signs in this mod, which are created with the [signalplate-placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalplate-Placer) item.
+
+## GUI
+
+You can create a signal by shift-right-clicking on a block with the signal-placer item. Then a GUI opens where you can configure the signal.
+
+![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_gui.PNG)
+
+On 1, you can change the signal type.
+
+On 2, you can customise the signal.
+
+On 3, you can give the signal a label which is then displayed on the signal (max. 6 characters).
+
+On 4, you get a preview of how the signal looks in the world.
+
+***
+
+When you have finished configuring the signal, close the GUI with ESC and the settings are written to the item. Now you can place the signal in the world by right-clicking.
+
+![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_world.PNG)
+
+To make the signal " light up", you have to [link](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) it to a [controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller).
