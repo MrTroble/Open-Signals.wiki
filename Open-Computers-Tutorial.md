@@ -14,3 +14,73 @@ The next step is to connect a [controller](https://github.com/German-Immersive-R
 Once you have placed and connected everything, you can type `lua` in the console to open the Lua interpreter. You can get out of this at any time with CTRL+D.
 
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/oc_tut_3.PNG)
+
+Very important, each command must be preceded by `component.signalcontroller.`
+
+***
+
+```lua
+component.signalcontroller.hasLink()
+```
+```java
+Output: boolean
+```
+With this command you can check whether the signal is correctly linked.
+
+***
+
+```lua
+component.signalcontroller.getSignalType()
+```
+```java
+Output: string
+```
+With this command you can display the signal type of the linked signal.
+
+***
+
+```lua
+component.signalcontroller.getSupportedSignalTypes()
+```
+```java
+Output: table{string, int <type>}
+```
+With this command you can display which signal types you can control. The ID in the form of an integer is relevant.
+
+***
+
+```lua
+component.signalcontroller.getSignalState(int <type>)
+```
+```java
+Output: int <state>
+```
+```lua
+Example: component.signalcontroller.getSignalState(3) -> 1
+```
+With this command, you can output which signal aspect displays the signal as an integer.
+
+*** 
+
+```lua
+component.signalcontroller.changeSignal(int <type>, int <state>)
+```
+```java
+Output: boolean
+```
+```lua
+Example: component.signalcontroller.getSignalState(3,1)
+```
+With this command you can finally adjust the signal. To do this, you must enter the IDs in the brackets as integers (signal type, signal state). You can find more information about what you can enter [here](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/ID-tables). A boolean is output whether it has been adjusted or not.
+
+***
+
+```lua
+component.signalcontroller.address
+```
+```java
+Output: string
+```
+With this command you can display the address of the controller.
+
+***
