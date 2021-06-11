@@ -3,7 +3,7 @@
 ## Blocks and Items
 ### Signal-Placer
 ### Signalplate-Placer
-### Linking Tool
+### [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool)
 ### Signal-Controller
 ## OpenComputers Integration
 ### [OpenComputers API](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/OpenComputers-API)
