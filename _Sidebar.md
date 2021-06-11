@@ -8,5 +8,5 @@
 ## OpenComputers Integration
 ### [OpenComputers API](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/OpenComputers-API)
 ### [Open Computers Tutorial](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Open-Computers-Tutorial)
-### Code-Examples
+### [Code-Examples](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Code-Examples)
 ### [ID tables](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/ID-tables)
