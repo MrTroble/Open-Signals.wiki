@@ -49,4 +49,4 @@ Originally the mod was made for our community server, which has a focus on real 
 
 [codingbytimo](https://github.com/codingbytimo) – Co-Developer
 
-[Der-Zauberer](https://github.com/Der-Zauberer) - Development and Design
+[Der-Zauberer](https://github.com/Der-Zauberer) – Development and Design
