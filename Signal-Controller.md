@@ -15,3 +15,5 @@ ATM BROKEN! (will be fixed)
 Not yet implemented! ([coming soon](https://open.spotify.com/track/26JuMz5G6fu9yS8Ndl7HhS?autoplay=true))
 
 ## Mode: Scripting
+
+See more information at [Open Computers Tutorial](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Open-Computers-Tutorial).
