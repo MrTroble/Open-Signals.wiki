@@ -1,3 +1,3 @@
-WIP
-
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/linking.PNG)
+
+With the Linking Tool you can link one signal to one controller. To do this, you must first right-click on the lowest block of the signal with the Linking Tool and then right-click on a controller. To dissolve a link, you have to shift-right-click on the controller. A linked signal can now be controlled via the controller.
