@@ -100,6 +100,7 @@ Status light | 13
 Malfunction | 14
 
 ## Shunting signals (RA)
+
 **type** | **type Int** | **type** | **type Int**
 --- | --- | --- |---
 Sh light (1 high) | 0 | Sh light (3 high) | 1
@@ -110,6 +111,7 @@ Sh0 | 1 | Sh0 | 1
 Sh1 | 2 | Sh1 | 2
 
 ## Traffic and tram signals
+
 **type** | **type Int** | **type** | **type Int** | **type** | **type Int**
 --- | --- | --- |--- | --- |---
 Tram | 0 | Car | 1 | Pedestrian | 2
@@ -122,3 +124,13 @@ F2 | 3 | Green | 3
 F3 | 4
 F4 | 5
 F5 | 6
+
+## Crossing signal (Bü)
+
+**type** | **type Int**
+--- | ---
+Bü | 0
+| | |
+**state** | **state Int**
+OFF | 0
+ON | 1
