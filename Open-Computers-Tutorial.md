@@ -84,4 +84,5 @@ Output: string
 With this command you can display the address of the controller.
 
 ## Own Program
-WIP
+
+If you want to run the signals via some kind of signal box, it is a good idea to write your own programme. You can find more information [here](https://ocdoc.cil.li/tutorial). And you can find examples of programmes in our [code samples](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Code-Examples). These are only simple examples and not fully functional signal boxes.
