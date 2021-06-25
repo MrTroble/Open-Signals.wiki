@@ -25,7 +25,6 @@ If you encounter any bugs or have any requests, feel free to open an [issue](htt
 Here you can find explanations of the signals (german only)
 [http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm ](http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm )
 ## Future and upcoming Features
-* UI update
 * Update to Minecraft versions 1.12+
 * Control signals by redstone
 * more railroad signals
