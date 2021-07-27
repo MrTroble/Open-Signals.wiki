@@ -17,7 +17,7 @@ If you encounter any bugs or have any requests, feel free to open an [issue](htt
 * Signals can be controlled by
     * OpenComputers
     * manually with the signal controller (GUI)
-    * or via redstone
+    * or via redstone (single mode, MUX mode)
 * Adjustable - With the signal placer you can assemble the signal to your wishes.
 * Performance friendly
 * Signal rotation by 22.5°
