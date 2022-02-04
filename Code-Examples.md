@@ -50,11 +50,11 @@ types3 = component.signalcontroller.getSupportedSignalTypes()
 while true do --loop
     local event_name = event.pullMultiple("redstone_changed", "interrupted")
     if event_name == "redstone_changed" then --change signals
-        Sig1.changeSignal(types.stopsignal,2)
-        Sig1.changeSignal(types.zs3,3)
-        Sig2.changeSignal(types.stopsignal,1)
-        Sig2.changeSignal(types.zs1,1)
-        Sig3.changeSignal(types.zs3,12)
+        Sig1.changeSignal(types1.stopsignal,2)
+        Sig1.changeSignal(types1.zs3,3)
+        Sig2.changeSignal(types2.stopsignal,1)
+        Sig2.changeSignal(types2.zs1,1)
+        Sig3.changeSignal(types3.zs3,12)
     elseif event_name == "interrupted" then --close programme
         break
     end
