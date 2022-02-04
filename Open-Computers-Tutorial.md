@@ -61,7 +61,7 @@ component.signalcontroller.getSignalState(int <type>)
 Output: int <state>
 ```
 ```lua
-Example: component.signalcontroller.getSignalState(3) -> 1
+Example: component.signalcontroller.getSignalState(types.zs3) -> 1
 ```
 With this command, you can output which signal aspect displays the signal as an integer.
 
