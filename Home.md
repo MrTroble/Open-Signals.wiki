@@ -54,3 +54,5 @@ Originally the mod was made for our community server, which has a focus on real 
 [codingbytimo](https://github.com/codingbytimo) – Co-Developer
 
 [Der-Zauberer](https://github.com/Der-Zauberer) – Development and Design
+
+If you like our mod and you want to support us, you can donate [here](https://github.com/sponsors/MrTroble). Thank you very much. <3
