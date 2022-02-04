@@ -12,7 +12,7 @@ On 1, you can change the signal type.
 
 On 2, you can customise the signal.
 
-On 3, you can give the signal a label which is then displayed on the signal (max. 6 characters).
+On 3, you can change the page, if there are more options to customise the signal.
 
 On 4, you get a preview of how the signal looks in the world.
 
