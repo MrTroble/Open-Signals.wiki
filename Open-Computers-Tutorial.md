@@ -45,7 +45,12 @@ component.signalcontroller.getSupportedSignalTypes()
 ```java
 Output: table{string, int <type>}
 ```
-With this command you can display which signal types you can control. The ID in the form of an integer is relevant.
+
+With this command you can display which signal types you can control. It is recommended to save this table as a variable. For example like this:
+
+```lua
+types = component.signalcontroller.getSupportedSignalTypes()
+```
 
 ***
 
@@ -69,9 +74,10 @@ component.signalcontroller.changeSignal(int <type>, int <state>)
 Output: boolean
 ```
 ```lua
-Example: component.signalcontroller.changeSignal(3,1)
+Example: component.signalcontroller.changeSignal(types.zs3,1)
 ```
-With this command you can finally adjust the signal. To do this, you must enter the IDs in the brackets as integers (signal type, signal state). You can find more information about what you can enter [here](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/ID-tables). A boolean is output whether it has been adjusted or not.
+With this command you can finally adjust the signal. Here we use the saved table from above and enter `types` at the first position. Now you have to enter a dot `.` followed by the part of the signal you want to change. With `component.signalcontroller.getSupportedSignalTypes()` you can view the list of supported signal types/parts. In our expample we want to change the zs3 part. Behind the `,` you enter an integer for the signal state. I recommended the trial and errror-method to find out which is the correct integer to insert.
+A boolean is output whether it has been adjusted or not.
 
 ***
 
