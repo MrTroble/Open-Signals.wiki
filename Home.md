@@ -23,8 +23,8 @@ If you encounter any bugs or have any requests, feel free to open an [issue](htt
 * Signal rotation by 22.5°
 * Wireless Redstone support (external mod: [https://github.com/German-Immersive-Railroading-Community/GIRC-Redstone](https://github.com/German-Immersive-Railroading-Community/GIRC-Redstone))
 
-Here you can find explanations of the signals (german version)
-[http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm ](http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm )
+Here you can find explanations of the signals 
+[http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm ](http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm) (german version)
 [http://www.sh1.org/eisenbahn/s.htm](http://www.sh1.org/eisenbahn/s.htm) (english version)
 
 ## Future and upcoming Features
