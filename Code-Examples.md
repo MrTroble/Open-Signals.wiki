@@ -88,11 +88,11 @@ term.write("x Close programme")
 while true do --loop
     local event_name, _, x, y = event.pullMultiple("touch", "interrupted")
     if event_name == "touch" and x == 1 and y == 1 then --Change signal to HP0
-        Sig1.changeSignal(types.stopsignal,1)
+        Sig1.changeSignal(types1.stopsignal,1)
     elseif event_name == "touch" and x == 1 and y == 2 then --Change signal to HP1
-        Sig1.changeSignal(types.stopsignal,2)
+        Sig1.changeSignal(types1.stopsignal,2)
     elseif event_name == "touch" and x == 1 and y == 3 then --Change signal to HP2
-        Sig1.changeSignal(types.stopsignal,3)
+        Sig1.changeSignal(types1.stopsignal,3)
     elseif event_name == "touch" and x == 1 and y == 5 then  --close programme
         term.clear()
         break
