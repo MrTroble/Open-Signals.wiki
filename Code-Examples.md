@@ -94,8 +94,4 @@ while true do --loop
         break
     end
 end
-```
-
-***
-
-In future updates, we will support our own wireless redstone system for turning switches on the one hand and detecting rail sensors on the other. Examples of this will follow accordingly. 
+``` 
