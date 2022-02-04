@@ -30,7 +30,7 @@ On 2, you can change the active profile.
 
 On 3, you can adjust the signal for the current profile.
 
-Next step is on 4, where you can change the side of controller.
+Next step is on 4, where you can change the side (down, up, north, south, west and east) of controller.
 
 So on 5 you can set the profile for redstone on and off state.
 
