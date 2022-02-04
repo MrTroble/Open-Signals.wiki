@@ -72,7 +72,7 @@ event = require("event")
 term = require("term")
 
 Sig1 = component.proxy(component.get("bee9d1c1-7298-4adb-a79f-8ba8ac5dc115"))
-types1 = component.signalcontroller.getSupportedSignalTypes()
+types1 = Sig1.getSupportedSignalTypes()
 
 --screen layout
 term.clear()
