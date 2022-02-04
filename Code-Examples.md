@@ -23,12 +23,12 @@ component = require("component")
 
 Sig1 = component.proxy(component.get("bee9d1c1-7298-4adb-a79f-8ba8ac5dc115")
 Sig2 = component.proxy(component.get("bb3") --The short form is also possible
-types1 = component.signalcontroller.getSupportedSignalTypes()
-types2 = component.signalcontroller.getSupportedSignalTypes()
+types1 = Sig1.getSupportedSignalTypes()
+types2 = Sig2.getSupportedSignalTypes()
 
 --Part to change the signal
-Sig1.changeSignal(types.stopsignal,2)
-Sig2.changeSignal(types.stopsignal,3)
+Sig1.changeSignal(types1.stopsignal,2)
+Sig2.changeSignal(types2.stopsignal,3)
 ```
 
 *** 
@@ -43,9 +43,9 @@ event = require("event")
 Sig1 = component.proxy(component.get("bee9d1c1-7298-4adb-a79f-8ba8ac5dc115"))
 Sig2 = component.proxy(component.get("bb3")) --The short form is also possible
 Sig3 = component.proxy(component.get("17e"))
-types1 = component.signalcontroller.getSupportedSignalTypes()
-types2 = component.signalcontroller.getSupportedSignalTypes()
-types3 = component.signalcontroller.getSupportedSignalTypes()
+types1 = Sig1.getSupportedSignalTypes()
+types2 = Sig2.getSupportedSignalTypes()
+types3 = Sig3.getSupportedSignalTypes()
 
 while true do --loop
     local event_name = event.pullMultiple("redstone_changed", "interrupted")
