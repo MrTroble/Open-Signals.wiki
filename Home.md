@@ -1,4 +1,4 @@
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/2021-04-04_12.55.55.png)
+![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_overview.png)
 
 # Welcome to the GIRSignals Wiki!
 GIR Signals is a Minecraft Mod with various german railroad signals.
