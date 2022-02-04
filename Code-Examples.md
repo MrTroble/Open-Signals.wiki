@@ -1,6 +1,6 @@
 ## Introduction
 
-If you want to run the signals via some kind of signal box, it is a good idea to write your own programme. You can find more information [here](https://ocdoc.cil.li/tutorial). You can find our OpenComputers tutorial [here](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Open-Computers-Tutorial). To adjust a signal, you must enter the ID for the type and state. You can find a list of these IDs [here](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/ID-tables). And below you will find some examples. Note that these are only simple examples and not fully functional signal boxes.
+If you want to run the signals via some kind of signal box, it is a good idea to write your own programme. You can find more information [here](https://ocdoc.cil.li/tutorial). You can find our OpenComputers tutorial [here](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Open-Computers-Tutorial). To adjust a signal, you must enter the ID for the type and state. And below you will find some examples. Note that these are only simple examples and not fully functional signal boxes.
 
 ## Examples
 
