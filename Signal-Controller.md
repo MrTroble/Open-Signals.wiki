@@ -12,9 +12,29 @@ In the manual mode, you can adjust the signal by clicking on the controller bloc
 
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/controller_manual.png)
 
+On 1, you can change between manual mode and redstone mode. OpenComputers integration is always available.
+
+On 2, you can adjust the signals aspects.
+
+On 3, you can see a preview of the signal. You can change preview mode with rightclick.
+
 ## Mode: Redstone
 
-Not yet implemented! ([coming soon](https://open.spotify.com/track/26JuMz5G6fu9yS8Ndl7HhS?autoplay=true))
+In the redstone mode, you can control a signal via sided redstone input on the controller.
+
+![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/controller_redstone.png)
+
+On 1, you can change between manual mode and redstone mode. OpenComputers integration is always available.
+
+On 2, you can change the active profile. 
+
+On 3, you can adjust the signal for the current profile.
+
+Next step is on 4, where you can change the side of controller.
+
+So on 5 you can set the profile for redstone on and off state.
+
+On 6, you get a preview of the signal.
 
 ## Mode: Scripting
 
