@@ -5,6 +5,7 @@
 ### [Signalplate-Placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalplate-Placer)
 ### [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool)
 ### [Signal-Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller)
+### [Signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
 ## OpenComputers Integration
 ### [OpenComputers API](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/OpenComputers-API)
 ### [Open Computers Tutorial](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Open-Computers-Tutorial)
