@@ -41,3 +41,5 @@ With the middle mouse button you return to the default view.
 To adjust a train route, you must be in the default view and select the start box with (main-) signal and then the destination box (main-) signal. Then a route between these signals should automatically be set and turn green, if the two signals are connected by a track line.
 
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_adjusted.PNG)
+
+To reset a train route, each box must currently be selected by right-clicking and pressing 'Reset'.
