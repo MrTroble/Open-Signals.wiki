@@ -47,7 +47,7 @@ Originally the mod was made for our community server, which has a focus on real 
 ## Credits
 [MrTroble](https://github.com/MrTroble) – Developer
 
-[Jeronimo](https://github.com/Jeronimo97) – Models and Textures
+[Jeronimo](https://github.com/Jeronimo97) – Models and Textures, QA
 
 [Uhutown](https://github.com/Uhutown) - Junior-Dev
 
