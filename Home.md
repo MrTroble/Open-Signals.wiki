@@ -49,12 +49,12 @@ Originally the mod was made for our community server, which has a focus on real 
 
 [Jeronimo](https://github.com/Jeronimo97) – Models and Textures
 
-[Uhutown](https://github.com/Uhutown) - Developer
+[Uhutown](https://github.com/Uhutown) - Junior-Dev
 
 [FGBxRamel](https://github.com/FGBxRamel) – Emotional Assistance
 
-[codingbytimo](https://github.com/codingbytimo) – Co-Developer
-
 [Der-Zauberer](https://github.com/Der-Zauberer) – Development and Design
+
+[codingbytimo](https://github.com/codingbytimo) – Junior-Dev (ret.)
 
 If you like our mod and you want to support us, you can donate [here](https://github.com/sponsors/MrTroble). Thank you very much. <3
