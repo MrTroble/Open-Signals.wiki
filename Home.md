@@ -49,6 +49,8 @@ Originally the mod was made for our community server, which has a focus on real 
 
 [Jeronimo](https://github.com/Jeronimo97) – Models and Textures
 
+[Uhutown](https://github.com/Uhutown) - Developer
+
 [FGBxRamel](https://github.com/FGBxRamel) – Emotional Assistance
 
 [codingbytimo](https://github.com/codingbytimo) – Co-Developer
