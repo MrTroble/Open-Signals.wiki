@@ -7,7 +7,7 @@
 ## Blocks
 ### [Signal-Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller)
 ### [Signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
-### [Redstone Input]()
+### [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
 ### [Redstone Output]()
 ## OpenComputers Integration
 ### [OpenComputers API](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/OpenComputers-API)
