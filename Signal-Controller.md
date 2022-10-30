@@ -10,29 +10,39 @@ In the manual mode, you can adjust the signal by clicking on the controller bloc
 
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/controller_manual.png)
 
-On 1, you can change between manual mode and redstone mode. OpenComputers integration is always available.
+1. You can change between manual mode and redstone mode. OpenComputers integration is always available.
 
-On 2, you can adjust the signals aspects.
+2. You can adjust the signals aspects.
 
-On 3, you can see a preview of the signal. You can change preview mode with rightclick.
+3. You can see a preview of the signal. You can change preview mode with rightclick.
 
 ## Mode: Redstone
 
-In the redstone mode, you can control a signal via sided redstone input on the controller.
+In the redstone mode, you can control a signal via sided redstone signal to the controller.
 
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/controller_redstone.png)
 
-On 1, you can change between manual mode and redstone mode. OpenComputers integration is always available.
 
-On 2, you can change the active profile. 
 
-On 3, you can adjust the signal for the current profile.
+1. You can change between manual mode and redstone mode. OpenComputers integration is always available.
 
-Next step is on 4, where you can change the side (down, up, north, south, west and east) of controller.
+2. You can change the active profile.
 
-So on 5 you can set the profile for redstone on and off state.
+The Redstone mode is profile-based. You can define the signal aspect for different profiles.
 
-On 6, you get a preview of the signal.
+3. You can adjust the signal for the current profile.
+
+4. Here you can change the active side of controller (down, up, north, south, west and east).
+
+5. Here you can select the profile to be displayed when Redstone is On or Off for the selected side.
+
+6. Here you get a preview of the signal.
+
+This makes it theoretically possible to define 12 profiles and use them simultaneously.
+
+## Mode: [MUX](https://en.wikipedia.org/wiki/Multiplexer)
+
+Currently not availabe
 
 ## Mode: Scripting
 
