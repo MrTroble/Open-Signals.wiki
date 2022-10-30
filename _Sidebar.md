@@ -15,4 +15,4 @@
 ### [Code-Examples](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Code-Examples)
 ## Content Packs
 ### [Ressourcepack Tool](https://github.com/German-Immersive-Railroading-Community/Resourcepack-Tools)
-### [Content Packs]()
+### [Content Packs](https://github.com/MrTroble/Open-Signals/wiki/Signalbox)
