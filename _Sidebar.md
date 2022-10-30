@@ -13,3 +13,6 @@
 ### [OpenComputers API](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/OpenComputers-API)
 ### [Open Computers Tutorial](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Open-Computers-Tutorial)
 ### [Code-Examples](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Code-Examples)
+## Content Packs
+### [Ressourcepack Tool](https://github.com/German-Immersive-Railroading-Community/Resourcepack-Tools)
+### [Content Packs]()
