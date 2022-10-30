@@ -1,11 +1,14 @@
 # Wiki
 ### [Home](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki)
-## Blocks and Items
+## Items
 ### [Signal-Placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Placer)
 ### [Signalplate-Placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalplate-Placer)
 ### [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool)
+## Blocks
 ### [Signal-Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller)
 ### [Signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
+### [Redstone Input]()
+### [Redstone Output]()
 ## OpenComputers Integration
 ### [OpenComputers API](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/OpenComputers-API)
 ### [Open Computers Tutorial](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Open-Computers-Tutorial)
