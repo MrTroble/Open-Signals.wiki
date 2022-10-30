@@ -1,48 +1,62 @@
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_overview.png)
 
-# Welcome to the GIRSignals Wiki!
-[GIR Signals](https://www.curseforge.com/minecraft/mc-mods/gir-signal-mod) is a Minecraft mod that adds German railroad signals. The signals are compatible with all train mods, but are originally designed for [ImmersiveRailroading](https://www.curseforge.com/minecraft/mc-mods/immersive-railroading). We also recommend using our own [Wireless-Redstone-Mod](https://www.curseforge.com/minecraft/mc-mods/girc-wireless-redstone) in addition to avoid driving the signals over large redstone lines. GIRSignals is also compatible with [OpenComputers](https://www.curseforge.com/minecraft/mc-mods/opencomputers), which can be used to control signals as well. 
+# Open Signals Wiki
+Welcome to the Open Signals Wiki!
+[Open Signals](https://www.curseforge.com/minecraft/mc-mods/open-signals) is a Minecraft mod that adds german and international railroad signals. The signals are compatible with all train mods. Open Signals is: ![Versions](http://cf.way2muchnoise.eu/versions/440990.svg)
+
+PLEASE NOTE THAT THE MOD IS STILL IN DEVELOPMENT AND SO BUGS MAY OCCUR!
 
 ## Troubleshooting
-If you encounter any bugs or have any requests, feel free to open an [issue](https://github.com/German-Immersive-Railroading-Community/GIRSignals/issues). The mod is still a work in progress, so problems may occur. Always make a backup of the world when updating.
+If you encounter any bugs or have any requests, feel free to open an [issue](https://github.com/MrTroble/Open-Signals/issues). Alternatively on our [Discord](https://discord.gg/Um97SHnrYp). The mod is still a work in progress, so problems may occur. If you find a problem, let us know, as we don't know all the bugs either.
+Always make a backup of the world when updating.
+
 ## Features
 * Various german signalling systems
-
     * Main and Distant signals (HV)
     * Combination signals (Ks)
     * Main light and distant signals (Hl)
-    * Traffic and tram signals
+    * Semaphore signals
+    * Tram signals
+    * Traffic lights
     * various signal plates (Lf, Sh, Ra, Wn, El, Ne, Bü, ...)
-* Fully functional even in far non-loaded chunks
 * Signals can be controlled by
     * OpenComputers
     * manually with the signal controller (GUI)
     * or via redstone
 * Adjustable - With the signal placer you can assemble the signal to your wishes.
 * Performance friendly
+* Fully functional even in far non-loaded chunks
 * Signal rotation by 22.5°
-* Wireless Redstone support (external mod: [https://github.com/German-Immersive-Railroading-Community/GIRC-Redstone](https://github.com/German-Immersive-Railroading-Community/GIRC-Redstone))
 
-Here you can find explanations of the signals
+Here you can find explanations of the signals. [http://www.sh1.org/eisenbahn/s.htm](http://www.sh1.org/eisenbahn/s.htm) (english version)
 
-[http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm ](http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm) (german version)
-
-[http://www.sh1.org/eisenbahn/s.htm](http://www.sh1.org/eisenbahn/s.htm) (english version)
+Hier findest du eine Erklärung zu den Signalen. [http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm](http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm) (german version)
 
 ## Future and upcoming Features
 You can find more information on our [Trello Board](https://trello.com/b/zhl9rABw/girmods).
 
+## Videos
+Coming soon
+
+## Content Packs
+Coming soon
+
+## Discord
+
+[![Discord](https://1000logos.net/wp-content/uploads/2020/10/Discord-logo-500x333.png)](https://discord.gg/Um97SHnrYp)
+
 ## Recommended and optional Mods
-[Immersive Railroading](https://www.curseforge.com/minecraft/mc-mods/immersive-railroading)
+Train Mods
+* [Immersive Railroading](https://www.curseforge.com/minecraft/mc-mods/immersive-railroading)
+* [Traincraft](https://www.curseforge.com/minecraft/mc-mods/traincraft)
+* [Real Train Mod](https://www.curseforge.com/minecraft/mc-mods/realtrainmod)
+* [Rails of War](https://www.curseforge.com/minecraft/mc-mods/rails-of-war)
 
 [OpenComputers](https://www.curseforge.com/minecraft/mc-mods/opencomputers)
 
-[GIRC-Redstone](https://github.com/German-Immersive-Railroading-Community/GIRC-Redstone)
+[Wireless Redstone](https://www.curseforge.com/minecraft/mc-mods/tc-wireless-redstone)
 
 [Invisible Lights](https://www.curseforge.com/minecraft/mc-mods/invisible-lights)
-
-## GIR Server
-Originally the mod was made for our community server, which has a focus on real life, economy and railroads. We are currently still under development and we look forward to your visit. Our team is very open to new members. Have a look at our [Discord](https://discord.com/invite/NTVpMVjAAR).
 
 ## Credits
 [MrTroble](https://github.com/MrTroble) – Developer
