@@ -39,19 +39,19 @@ But it is not enough to simply link the signal or redstone IO to the signalbox b
 
 If you have a signal, you have to select the right signal from the list. In the list were all parts which are conncted to the block. It is best to give each signal an individual name (custom name) to be able to distinguish them.
 
-If you want to limit the speed on a route (and this should then be displayed accordingly on the signal), a route element must be selected between the two signals. The route element directly on the signal is not in the route and therefore does not work!
+If you want to limit the speed on a route (and this should then be displayed accordingly on the signal), a route element must be selected between the two signals. The route element directly on the signal is not in the pathway and therefore does not work!
 
 With [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) it is possible to change switches (points).
 
-With [redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) you can connect sensors to the signalbox, if you want to block or unblock/reset a selected pathway.
+With [redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) you can connect sensors to the signalbox, if you want to automatically block or unblock/reset a selected pathway.
 
 Now with the middle mouse button you save the settings and return to the default operating view.
 
 ## Operating
 
-To adjust a train route, you must be in the default view and select the start grid with (main-) signal and then the destination grid (main-) signal. Then a route between these signals should automatically be set and turn green if the two signals are connected by a track line. Then also all parts are automatically set to the correct position. 
+To adjust a train route, you must be in the default view and select the start box with (main-) signal and then the destination box with (main-) signal. Then a route between these signals should automatically be set and turn green if the two signals are connected by a track line. Then also all parts are automatically set to the correct position. 
 
-If you are working with [redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) and sensors under the rail. The route goes red, if the train passes the sensor. Now the entire pathway is blocked by the train. When the train leaves the pathway, it reset all parts to default. (It is even possible to reset partial pathways or permanent block a track when a train is parking on it).
+If you are working with [redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) and sensors under the rail. The route goes red, if the train passes the sensor. Now the entire pathway is blocked by the train. When the train leaves the pathway, it reset all parts to default. (It is even possible to reset partial pathways or permanent block a track when a train is parking on it (_Explanation will follow later_)).
 
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_adjusted.PNG)
 
