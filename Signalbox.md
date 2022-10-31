@@ -27,7 +27,7 @@ With left click you can place or delete the element in the grid. With a click on
 
 ## Settings
 
-In the settings view you have an overview of the connected signals. You can link signals, [redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) and [redstone outputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) with the [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) to the signalbox. Here you can unlink chosen signals.
+In the settings view you have an overview of the connected signals. You can link signals, [redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) and [redstone outputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) with the [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) to the signalbox. Here you can also unlink chosen signals.
 
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_settings.PNG)
 
