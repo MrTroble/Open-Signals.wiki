@@ -44,7 +44,7 @@ If you have a signal, you have to select the right signal from the list. In the 
 
 If you want to limit the speed on a route (and this should then be displayed accordingly on the signal), a route element must be selected between the two signals. The route element directly on the signal is not in the pathway and therefore does not work!
 
-With [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) it is possible to change switches (points).
+With [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) it is possible to change switches (points). Or you can place a [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) right next to a [signal controller](https://github.com/MrTroble/Open-Signals/wiki/Signal-Controller) and use this in redstone mode and load a profile.
 
 With [redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) you can connect sensors to the signalbox, if you want to automatically block or unblock/reset a selected pathway.
 
