@@ -22,3 +22,5 @@ When you have finished configuring the sign, close the GUI with ESC and the sett
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/sign_world.PNG)
 
 In addition, it is possible to [link](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) some signs/signals in order to be able to use their function.
+
+You can rename most of the signals with right click on the lowest block. Keep in mind, that the signal name will mostly displayed on it.
