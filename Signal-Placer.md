@@ -26,3 +26,5 @@ When you have finished configuring the signal, close the GUI with ESC and the se
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_world.PNG)
 
 To finally make the signal " light up", you have to [link](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) it to a [controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller).
+
+You can rename signals with right click on the lowest block. Keep in mind, that the signal name will mostly displayed on it.
