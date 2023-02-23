@@ -54,8 +54,8 @@ Because of this individuality, it is not always easy for the layman to get into 
 * <u> **INT**</u> refers to an integer without limitation of storage capacity. So: <u> **120**</u>
 * <u> **FLOAT**</u> refers to a floating-point number without limitation of storage capacity. So: <u> **1.2**</u>
 * <u> **BOOLEAN**</u> refers to a truth value (1 bit): either <u> **true**</u> or <u> **false**</u>
-* <u> **RELATION**</u> refers to a special STRING that forms a propositional formula. These are treated separately in \ref{relationandproperties}.
-* <u> **PROPERTIES**</u> refers to a special STRING that contains a certain property name. These are treated separately in \ref{Signalsystem}.
+* <u> **RELATION**</u> refers to a special STRING that forms a propositional formula. These are treated separately in [Relation](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#relations).
+* <u> **PROPERTIES**</u> refers to a special STRING that contains a certain property name. These are treated separately in [register signal system](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#register-signal-system).
 
  If a **...** comes after one of these types in the documentation, it means that it is a list. So, multiple different entries, also with value pairs, can be made. Example: For
 ```json
