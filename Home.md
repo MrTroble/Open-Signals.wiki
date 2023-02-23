@@ -1,8 +1,8 @@
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_overview.png)
+![Open Signals](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_overview.png)
 
 # Open Signals Wiki
 Welcome to the Open Signals Wiki!
-[Open Signals](https://www.curseforge.com/minecraft/mc-mods/open-signals) is a Minecraft mod that adds german and international railroad signals. The signals are compatible with all train mods. Open Signals is: ![Versions](http://cf.way2muchnoise.eu/versions/440990.svg)
+[Open Signals](https://www.curseforge.com/minecraft/mc-mods/open-signals) is a Minecraft mod that adds german and international railroad signals. The signals are compatible with all train mods. Open Signals is: [![Versions](http://cf.way2muchnoise.eu/versions/440990.svg)](https://www.curseforge.com/minecraft/mc-mods/open-signals)
 
 PLEASE NOTE THAT THE MOD IS STILL IN DEVELOPMENT AND SO BUGS MAY OCCUR!
 
