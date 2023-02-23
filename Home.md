@@ -11,22 +11,16 @@ If you encounter any bugs or have any requests, feel free to open an [issue](htt
 Always make a backup of the world when updating.
 
 ## Features
-* Various german signalling systems
-    * Main and Distant signals (HV)
-    * Combination signals (Ks)
-    * Main light and distant signals (Hl)
-    * Semaphore signals
-    * Tram signals
-    * Traffic lights
-    * various signal plates (Lf, Sh, Ra, Wn, El, Ne, Bü, ...)
+* adds a lot of commonly used german signal systems
 * Signals can be controlled by
-    * OpenComputers
     * manually with the signal controller (GUI)
-    * or via redstone
+    * via redstone
+    * with our signalbox
 * Adjustable - With the signal placer you can assemble the signal to your wishes.
 * Performance friendly
 * Fully functional even in far non-loaded chunks
 * Signal rotation by 22.5°
+* you can add your own signals with our contentpack system
 
 Here you can find explanations of the signals. [http://www.sh1.org/eisenbahn/s.htm](http://www.sh1.org/eisenbahn/s.htm) (english version)
 
@@ -39,7 +33,10 @@ You can find more information on our [Trello Board](https://trello.com/b/zhl9rAB
 Coming soon
 
 ## Content Packs
-Coming soon
+In our [documentation]() of the contentpack system we explain how it is built and works, as well as the included features.
+
+You can find a list of created content packs here: [ContentPack List]()
+
 
 ## Discord
 
