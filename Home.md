@@ -33,9 +33,9 @@ You can find more information on our [Trello Board](https://trello.com/b/zhl9rAB
 Coming soon
 
 ## Content Packs
-In our [documentation]() of the contentpack system we explain how it is built and works, as well as the included features.
+In our [documentation](https://github.com/MrTroble/Open-Signals/wiki/Content-Pack-Documentation) of the contentpack system we explain how it is built and works, as well as the included features.
 
-You can find a list of created content packs here: [ContentPack List]()
+You can find a list of created content packs here: [ContentPack List](https://github.com/MrTroble/Open-Signals/wiki/Content-Packs)
 
 
 ## Discord
