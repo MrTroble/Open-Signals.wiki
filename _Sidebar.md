@@ -10,10 +10,10 @@
 ### [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
 ### [Redstone Output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output)
 ## OpenComputers Integration
-(OpenComputers will not be officially supported in the future anymore)
+(OpenComputers is not supported anymore)
 ### [OpenComputers API](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/OpenComputers-API)
 ### [Open Computers Tutorial](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Open-Computers-Tutorial)
 ### [Code-Examples](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Code-Examples)
 ## Content Packs
-### [Ressourcepack Tool](https://github.com/German-Immersive-Railroading-Community/Resourcepack-Tools)
-### [Content Packs](https://github.com/MrTroble/Open-Signals/wiki/Content-Packs)
+### [Content Pack Docs](https://github.com/MrTroble/Open-Signals/wiki/Content-Pack-Documentation)
+### [Content Pack List](https://github.com/MrTroble/Open-Signals/wiki/Content-Packs)
