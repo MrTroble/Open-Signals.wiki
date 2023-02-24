@@ -71,11 +71,15 @@ any number of pairs can be included:
 
 ***
 
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
+
 ### Relations
 
 In the following, we present important methods and briefly explain our operators used for the propositional logic. In general, it is a good idea to get more information about this on the Internet.
 
 ***
+
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
 
 ### Functions
 
@@ -100,6 +104,8 @@ In the following, we present important methods and briefly explain our operators
 ```
 
 ***
+
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
 
 ### Propositional logic
 
@@ -216,6 +222,8 @@ First of all as <u>important</u> information:
 To avoid overlapping with other CPs, it is advisable to name your signal systems uniquely, e.g. 'jeronimo_hvsignal'. Therefore it is also advisable to create subfolders with your individual content pack name for the models and textures.
 
 ***
+
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
 
 ### Register signal system
 
@@ -370,6 +378,8 @@ or
 
 ***
 
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
+
 ### Enum Definition/Setting Options
 
 With the setting options it is possible to accept several values for a signal property, e.g. for signal aspects. For this you have to create an enums.json file in the **enumdefinition/** folder where lists of setting options are created.
@@ -388,6 +398,8 @@ The name of the list must be unique to avoid overlapping with other CPs.
 
 ***
 
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
+
 ### Creating a placement tool
 
 You can create your own selection item that can be used to place your signal systems. To do this, you need to create a tools.json in the **tools/** folder that contains a list of selection items. When you register a new selection item, you need an item model and an item texture.
@@ -401,6 +413,8 @@ This tool would now be stored internally as 'placementtool'. Normally you only n
 
 ***
 
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
+
 ### Models and textures
 
 At the current time, our system only supports valid Json block models. Therefore we recommend to work with Blockbench for modeling. Textures can also be created and edited with Blockbench or with other image editors like GIMP. Due to the fact that there are plenty of tutorials on the internet on how the programs work, we will not go into detail on how to create models and textures. Only we will explain a few peculiarities that exist with the Json files in more detail.
@@ -409,23 +423,197 @@ It is best that you do not model the signal as a whole. All parts that are later
 
 The textures should be stored in **textures/blocks/yourcontentpack/** and the models in **models/block/yourcontentpack/** to avoid overlaps with other CPs.
 There are still 2 special features for models. On the one hand a tintindex can be defined for a texture and on the other hand the texture variable in the [models definition](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#creating-a-model-definition) can be used for exchange textures.
+```json
+{
+    "textures": {
+        "1": "opensignals:blocks/default/shield_black",
+        "15": "opensignals:blocks/zs3/off",
+        "overlay": "opensignals:blocks/zs3/z10",
+        "particle": "opensignals:blocks/default/shield_black"
+    },
+    "elements": [
+        {
+            "name": "overlay",
+            "from": [5.5, 1, 3.9],
+            "to": [10.5, 8, 3.9],
+            "faces": {
+                 "north": {"uv": [0, 0, 5, 7], "textures": "#overlay", "tintindex": 1}
+            }
+        },
+        {
+            "..."
+        }
+    ]
+} 
+```
+**Tintindex**
+
+The tint index is a "coloring index" that can be used to recolor textures afterwards. The number indicates the respective entry in the colors list in the [signal system](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#register-signal-system). The first entry has the index 0.
+
+Usually this feature is only used for special cases and is not used regularly.
+
+**Texture variables**
+
+The texture variables can be used to overwrite the textures for various settings. This is done in [model definition](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#creating-a-model-definition) by defining a new texture for the given texture variable. Of course, the texture variable can also be renamed in order to better assign it to itself.
+
+**Luminous textures**
+
+If OptiFine is installed, textures can be used which have a glow effect ('emissive'). For this, the corresponding textures must be duplicated in the same folder and a file must contain '_e' at the end of the name. Example: **texture.png** and **texture_e.png**. Also 'Emissive-Texture' must be activated in the OptiFine settings. must be activated.
 
 ***
+
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
 
 ### Creating a Model Definition
 
+In the model definition, the individual models are combined to form a signal system. Conditions can also be specified for when individual models are displayed. Furthermore, exchange textures can be specified.
+```json
+{
+    "textures": {
+        "VAR...": "TEXTUREFILE"
+    },
+    "models": {
+        "MODELFILE...": {
+            "textures": [
+                 {
+                      "loadOFFstate": "BOOLEAN"
+                      "blockstate": "RELATION",
+                      "retexture": {
+                          "VARIABLE...": "VAR || TEXTUREFILE"
+                      },
+                      "extentions": {
+                          "EXTENTION.json...": {
+                              "PROPERTY": "VARIABLE"
+                          }
+                      },
+                      "x": "INT",
+                      "y": "INT",
+                      "z": "INT"
+                 },
+                 {
+                     "..."
+                 }
+            ],
+            "x": "INT",
+            "y": "INT",
+            "z": "INT"
+        }
+    }
+}
+```
+
+**Explanations**
+* <u> **textures**</u> Here texture files (TEXTUREFILE) can be stored temporarily in internal variables (VAR), so that the texture file does not have to be specified everywhere. The texture file is the path + filename. Can be present. May contain multiple entries.
+```json
+"texture1": "opensignals:blocks/path/texture1"
+```
+* <u> **models**</u> The individual models (MODELFILE) for the signal system are listed here. Conditions for block states and exchange textures can be defined for the models. Must be present. The MODELFILE consists of "folder"/"file "starting from "models/blocks/".
+```json
+"models": {"ks/ks_ne2": {"..."}}
+```
+* <u> **textures**</u> is a list of elements. Must be present, can contain multiple elements as well as an empty list.
+```json
+"textures": [{"..."}]
+```
+* <u> **loadOFFstate**</u> indicates whether a specified off/off state should be loaded. Can be present. Default value is true so on.
+```json
+"loadOFFstate": true
+```
+It is important that if you set loadOFFState to false, that you also have a value in your EnumClass that is OFF, otherwise this will not work.
+* <u> **blockstate**</u> contains conditions (RELATION) when this model or block state should be loaded. Must be present. Can be left empty. The methods are explained in more detail in [funtions](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#functions).
+```json
+"blockstate": "with(COMBISIGNAL.OFF)",
+"blockstate": "has(KOMBITYPE)",
+"blockstate": "hasandis(NE2)"
+```
+* <u> **retexture**</u> allows to exchange single textures in a model. This allows, for example, partial models for different signal terms to be reduced to one partial model. Can be present. VARIABLE is the texture variable from the model. VAR is the internal texture variable defined under "textures", alternatively the texture file (TEXTUREFILE) can be specified directly.
+```json
+"retexture": {"1": "texture1"}
+```
+* <u> **extentions**</u> is an extension. It allows certain things that are common to multiple signal systems to be swapped out to their own files. The extension file (EXTENTION) is in the **modeldefinitions/** folder and must be named as follows: **test.extention.json** VARIABLE is the texture variable from the model. PROPERTY specifies the associated signal property. Can be present. May contain multiple elements.
+```json
+"extentions": {"test.json": {"TEST_PROPERTY": "3"}}
+```
+* <u> **x**</u> Left-right shift of partial model or block state. Can be present. The default value is 0. Decimal numbers are allowed.
+```json
+"x": 0
+```
+* <u> **y**</u> Vetical displacement of the partial model or block state. Should be present. The default value is 0. Decimal numbers are allowed.
+```json
+"y": 0
+```
+* <u> **z**</u> Shift the partial model or block state back and forth. Can be present. The default value is 0. Decimal numbers are allowed.
+```json
+"z": 0
+```
+
 ***
+
+In the following the extention file is presented.
+```json
+{
+    "extention": {
+        "ENUM...": "TEXTUREFILE"
+    }
+}
+```
+**Explanations**
+* <u> **extention**</u> is an extension for the model definition. With it, certain things can be separated from the model definition, which are the same in several signal systems and thus do not have to be listed several times. TEXTUREFILE is the path to the texture file. ENUM is the setting from the setting list enum/enums.json for which the respective texture is valid. Can contain several entries. Does not have to exist.
+```json
+"extention": {"WRW": "opensignals:blocks/mast_sign/wrw"}
+```
+We use this feature e.g. for the mast signs, since this is present at each light signal system. However, this is usually not required and can be omitted for the sake of simplicity.
+
+***
+
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
 
 ### Adding sounds
 
+To add sounds to the signals, they must be placed in the **sounds/** folder.
+
+It is recommended to create a subfolder with the contentpack name to increase the compatibility to other CPs.
+
+The respective sound must still be registered in the **sounds.json**, which is located in the **opensignals/** main folder.
+```json
+{
+    "SOUND": {"category": "block", "sounds": [{"name": "opensignals:CONTENTPACKNAME/FILE"}]},
+    "andreas_cross": {"category": "block", "sounds": [{"name": "opensignals:andreas_cross"}]}
+}
+```
+
+
 *** 
+
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
 
 ### Signal Configs for the Signalbox
 
+Due to the fact that the interlockings are not yet usable in the current version, we will not go into further detail here. As soon as there is an update, we will publish an updated version of the documentation. will be published.
+
 ***
 
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
+
 ### Creating language files
- 
+
+For the translations and display names in the game, the internal language keys with translation must be specified in the language file. There should always be the English (**en_us**) file, because this is the default of Minecraft. In addition, you can specify other translations, such as German (**de_de**).
+
+Note: For Minecraft version 1.12 and earlier, the language files are stored in the custom **.lang** format. From Minecraft version 1.13 onwards then in **.json** format.
+
+The best way to find out the language keys is to start the game without these files and take a close look at your signals in the selection item as well as in the signal controller and note the 'keys'.
+
+Language file in json format.
+```json
+{
+    "block.opensignals.kssignal": "Ks - Combination signal"
+}
+```
+Language file in Lang format.
+```
+tile.kssignal.name=Ks Signal
+```
+
 ***
 
 [To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
