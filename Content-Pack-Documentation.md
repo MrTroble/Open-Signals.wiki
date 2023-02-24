@@ -73,13 +73,64 @@ any number of pairs can be included:
 
 ### Relations
 
+In the following, we present important methods and briefly explain our operators used for the propositional logic. In general, it is a good idea to get more information about this on the Internet.
+
 ***
 
 ### Functions
 
+* <u> **config() method**</u> The config method can be used to set signal properties (PROPERTY) as a condition for something, e.g. for other signal properties or signal settings. In the sense that something must be given for something else to work. Used in the [signal systems](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#register-signal-system). Several signal properties can also be logically linked. See [propositional logic](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#propositional-logic).
+```json
+"config(PROPERTY.ENUM)"
+```
+
+* <u> **with() method**</u> The with method can be used to set signal properties (PROPERTY) and the associated setting options (ENUM) as conditions for submodels. In the sense that something must be given for something else to work. Used in the [model definition](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#creating-a-model-definition). Several signal properties can also be logically linked to each other. logically. See [propositional logic](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#propositional-logic).
+```json
+"with(PROPERTY.ENUM)"
+```
+
+* <u> **hasandis() method**</u> The hasandis() method can be used to set truth value properties (BOOLEAN-PROPERTY) as conditions for partial models. A Boolean property is a signal property whose enumClass is BOOLEAN. More about this in [signal systems](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#register-signal-system). The method queries whether the respective BOOLEAN-PROPERTY is given or not and, in contrast to the has() method, refers only to the own model part. In the sense that something must be given, so that something else works. Used in the [model definition](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#creating-a-model-definition). Multiple signal properties can also be logically linked. See [propositional logic](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#propositional-logic).
+```json
+"hasandis(BOOLEAN-PROPERTY)"
+```
+
+* <u> **has() method**</u> The has() method can be used to set truth value properties (BOOLEAN-PROPERTY) as conditions for partial models. The method queries whether the respective BOOLEAN-PROPERTY is given or not and refers in contrast to the hasandis() method only to another model part. In the sense that something must be given for something else to work. Used in the [model definition](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#creating-a-model-definition). Several signal properties can also be can be logically connected. See [propositional logic](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#propositional-logic).
+```json
+"has(BOOLEAN-PROPERTY)"
+```
+
 ***
 
 ### Propositional logic
+
+* && (AND link)
+* || (OR link)
+* ( ) (brackets)
+* ! (negation)
+
+|A|B|A && B||A|B|A \|\| B|
+|---|---|---|---|---|---|---|
+|t|t|t||t|t|t|
+|t|f|f||t|f|t|
+|f|t|f||f|t|t|
+|f|f|f||f|f|f|
+
+
+|A|B|C|(A \|\| B) && C||A|B|C|(A && B) \|\| C|
+|---|---|---|---|---|---|---|---|---|
+|t|t|t|t||t|t|t|t|
+|t|t|f|f||t|t|f|t|
+|t|f|t|t||t|f|t|t|
+|t|f|f|f||t|f|f|f|
+|f|t|t|t||f|t|t|t|
+|f|t|f|f||f|t|f|f|
+|f|f|t|f||f|f|t|t|
+|f|f|f|f||f|f|f|f|
+
+|A|!A|
+|---|---|
+|t|f|
+|f|t|
 
 ***
 
@@ -130,27 +181,234 @@ A CP is generally structured like a normal resource pack for Minecraft. Only we 
             * items/contentpackname/
         * tools/
 
+**Explanations**
+* <u> **assets**</u> is the base folder. Must exist.
+* <u> **opensignals**</u> identifies that the CP belongs to the Opensignals mod. Must exist.
+* <u> **enumdefinition**</u> contains one or more files that add new setting options. Should exist.
+* <u> **lang**</u> contains the translation files to your settings and signals. Should exist.
+* <u> **modeldefinitions**</u> contains the files that control the behavior of your models. Should exist.
+* <u> **models**</u> contains all the models for the items and the signal parts that make up the overall model. Should exist.
+* <u> **signalconfigs**</u> contains possible configuration files for the signal boxes. Can exist.
+* <u> **change contains**</u> configurations that are used when setting a route. Can exist.
+* <u> **default contains**</u> configurations that are used when setting to an end block. Can exist.
+* <u> **reset contains**</u> configurations that are used when resolving routes. Can exist.
+* <u> **shunting contains**</u> configurations that are used when setting shunting routes. Can exist.
+* <u> **signalsystems**</u> contains all definitions for the signal systems. Should exist.
+* <u> **sounds**</u> contains all sounds and their configurations. Can exist.
+* <u> **textures**</u> contains all textures that your block or item models need. Should exist.
+* <u> **tools**</u> contains all definitions for self-defined selection items. Can exist.
+
+In order to increase compatibility with other CPs and our own models and textures you should make a subfolder with your contentpackname in the folders **models/block/**, **models/item/**, **textures/blocks/** and **textures/items/**, like it is done in the structure above. Note that you have to specify this for your models as well.
+
+Note: Except for the specified folders, no other folder should have a subfolder with your CP name, because the files in these subfolders cannot be used by our system.
+
 ***
 
 [To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
 
 ## How do I create a CP?
 
+In this chapter we describe how to create a CP. Thereby we explain the registration of signal systems, the setting options and the selection item. We only briefly go into the models and textures and explain how the model definition is structured. In addition, we present how to add sounds to the signals, make signals compatible with the signalbox and finally how the language files work.
+
+The most sensible approach, in our opinion, is to first think about what signals you want to what signals you want to add. After that you should create the model and the corresponding textures including textures that should be replaced, e.g. for lamps. for lamps. If you use sounds, they can be added in the first steps, if possible, so that you can first steps, so that you have all the 'assets' you will need later. available. For the signals themselves you have to register your then selection-item and register the signal system with all its settings. After that the individual model parts must be put together and defined, how they behave, depending on the settings. behave, depending on the settings. Optionally, the signal system can then be made compatible with the signalbox and last but not least, language files must be written so that the display names in Minecraft are correct.
+
+First of all as <u>important</u> information:
+To avoid overlapping with other CPs, it is advisable to name your signal systems uniquely, e.g. 'jeronimo_hvsignal'. Therefore it is also advisable to create subfolders with your individual content pack name for the models and textures.
+
 ***
 
 ### Register signal system
+
+If you want to create a new signal system, you have to register it. For this you have to create a json file with your signal system name in the **signalsystems/** folder. This file contains important information about the settings of the system, as well as the properties (PROPERTY) of the signals.
+
+```json
+{
+   "systemProperties": {
+        "placementToolName": "NAME",
+        "canLink": "BOOLEAN",
+        "defaultHeight": "INT",
+        "customNameRenderHeight": "FLOAT",
+        "offsetX": "FLOAT",
+        "offsetY": "FLOAT",
+        "signScale": "FLOAT",
+        "signWidth": "FLOAT",
+        "colors": [
+            "COLOR..."
+        ],
+        "renderHeights": {
+            "RELATION...": "FLOAT"
+        },
+        "signalHeights": {
+            "RELATION...": "FLOAT"
+        },
+        "sounds": {
+            "RELATION...": {
+                "name": "SOUND",
+                "length": "INT"
+            }
+        },
+        "redstoneOutputs": {
+            "RELATION..." : "PROPERTY"
+        }
+    },
+    "seProperties": [
+        {
+            "name": "PROPERTY",
+            "enumClass": "ENUM-LIST",
+            "defaultState": "STATE",
+            "changeableStage": "STAGE",
+            "autoname": "BOOLEAN",
+            "dependencies": "RELATION..."
+        },
+        {
+            "name": "PROPERTY",
+            "defaultState": "BOOLEAN",
+            "changeableStage": "STAGE",
+            "autoname": "BOOLEAN",
+            "dependencies": "RELATION..."
+        }
+    ]
+}
+```
+
+**Explanations**
+
+* <u> **systemProperties**</u> specifies the basic signal system settings. Must be present.
+* <u> **placementToolName**</u> specifies in which selection item the signal system is registered. Must be present and is specified as a string. Here the internal name of the item must be used. Ex:
+```json
+"placementToolName": "signalplacer"
+```
+If you create your own placementtools, please note that the names are stored in lowercase, without spaces and without underscores.
+* <u> **canLink**</u> specifies if you can link the signal to a controller or interlocking. Can be present. By default it is turned on (true), but can be turned off (false).
+```json
+"canLink": false
+```
+* <u> **defaultHeight**</u> specifies how big the signal is. Should be present. The default value is 1. It only integers ≥ 0 are allowed. Where 0 corresponds to a height of 1 block.
+```json
+"defaultHeight": 1
+```
+* <u> **customNameRenderHeight**</u> Displacement of the rendered text on the vertical axis. Can be present. Activates the rendered text if it is present. Decimal numbers are allowed.
+```json
+"customNameRenderHeights": 1.4
+```
+* <u> **offsetX**</u> Shifts the rendered text to left-right. Can be present. Is bound to the customNameRenderHeight. The default value is 0. Decimal numbers are allowed.
+```json
+"offsetX": -0.3
+```
+* <u> **offsetY**</u> Displacement of the rendered text back and forth. Can be present. Is bound to the customNameRenderHeight. The default value is 0. Decimal numbers are allowed.
+```json
+"offsetY": 0.15
+```
+* <u> **signScale**</u> specifies the magnification factor of the text size. Can be present. Is bound to the customNameRenderHeight. The default value is 1. Decimal numbers are allowed.
+```json
+"signScale": 3.5
+```
+* <u> **signWidth**</u> specifies the width of the text field in font pixels. Can be present. Is bound to the customNameRenderHeight. The default value is 22. Decimal numbers are allowed.
+```json
+"signScale": 22
+```
+* <u> **colors**</u> is the color for tint indices in models. Can be present. The first number in the list is index 0, the second number is index 1, etc. The decimal numbers (16777215 - white) of the colors are allowed. The value of the color can be found on the website [Hexadecial / Decimal Colors](https://www.mathsisfun.com/hexadecimal-decimal-colors.html). We will discuss the tint index in more detail in [Models and textures](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#models-and-textures).
+```json
+"colors": [16777215, 0]
+```
+* <u> **renderHeights**</u> specifies under which conditions (RELATION) the default height (FLOAT) of the rendered text should be overwritten. Can be present. Several entries can be made. Decimal numbers are allowed.
+```json
+"renderHeights": {"config(SH_HIGH.HIGH)": 2.373}
+```
+* <u> **signalHeights**</u> defines under which conditions (RELATION) the defaultHeight of the signals is overwritten. Can be used. Several entries can be made. Integers ≥ 0 are allowed.
+```json
+"signalHeights": {"config(SH_HIGH.HIGH)": 2}
+```
+* <u> **sounds**</u> specifies the conditions (RELATION) under which a sound (SOUND) should be played and should be repeated (INT). Can be present. Several entries can be made. SOUND is the internal sound name. INT specifies the time length of the sound in ticks. Where 20 ticks correspond to one second. The value must only be specified if the sound should repeat after the specified time. The value should be the exact length of the sound.
+```json
+  {
+        "sounds": {
+            "config(ac_blink_light.TRUE)": {
+                "name": "andreas_cross",
+                "length": 84
+            }
+        }
+    }  
+```
+* <u> **redstoneOutputs**</u> specifies under which conditions (RELATION) and which signal properties (PROPERTY) is bound. Can be present. Several entries can be made.
+```json
+"redstoneOutput": {"config(manual.TRUE)": "powered"}
+```
+* <u> **seProperties**</u> lists the individual signal properties (PROPERTY). Signal properties are the individual components on a signal that you should be able to set. Must be present. But can contain an empty list [ ] or several entries.
+
+* <u> **name**</u> is the internal name of the respective signal property (PROPERTY). Must be present.
+```json
+"name": "combisignal_distant"
+```
+* <u> **enumClass**</u> specifies the list of setting options for this property. Should be present, if you have multiple setting options. If a signal property can only be switched on or off, Boolean can also be used, then enumClass is not specified.
+```json
+"enumClass": "KSDistant"
+```
+* <u> **defaultState**</u> specifies the default setting of the property. Must be present. If an enumClass is specified, a valid value from the settings list must be specified. The structure and function is explained in more detail in [Enum Definition/Setting Options](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#enum-definitionsetting-options). If it is a Boolean, 'true' or 'false' must be specified.
+```json
+"defaultState": "OFF"
+```
+or
+```json
+"defaultState": true
+```
+* <u> **changeableStage**</u> specifies where to change this signal property. Should be present. Default setting is APISTAGE. Possible stages are:
+    * **APISTAGE**: Is in both the selection item and the signal controller.
+    * **GUISTAGE**: Is only in the selection item.
+    * **APISTAGE_NONE_CONFIG**: Is only in the signal controller.
+```json
+"changeableStage": "GUISTAGE"
+```
+* <u> **autoname**</u> specifies whether to name the settings as specified in the game or whether to change them manually in the language file. Can be specified. Default value is 'false' so off.
+```json
+"autoname": true
+```
+* <u> **dependencies**</u> specifies to which conditions (RELATION) the signal property is bound. Can be present. The method is explained in more detail in [funtions](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#functions).
+```json
+"dependencies": "config(KOMBITYPE.DISTANT)"
+```
 
 ***
 
 ### Enum Definition/Setting Options
 
+With the setting options it is possible to accept several values for a signal property, e.g. for signal aspects. For this you have to create an enums.json file in the **enumdefinition/** folder where lists of setting options are created.
+
+The name of the list must be unique to avoid overlapping with other CPs.
+```json
+{
+    "KSDistant": [
+        "OFF", "KS1", "KS1_BLINK", "KS2"
+    ],
+    "HP": [
+        "OFF", "HP0", "HP1", "HP2", "SHUNTING"
+    ]
+}
+```
+
 ***
 
 ### Creating a placement tool
 
+You can create your own selection item that can be used to place your signal systems. To do this, you need to create a tools.json in the **tools/** folder that contains a list of selection items. When you register a new selection item, you need an item model and an item texture.
+```json
+{
+    "placementtools": ["PLACEMENT_TOOL"]
+}
+```
+
+This tool would now be stored internally as 'placementtool'. Normally you only need one selection item. You may access already existing ones, but for the sake of clarity we recommend to create a separate placement tool for your signal systems for each CP. Your tool should have a unique name, so that it does not overlap with other CPs. overlaps with other CPs.
+
 ***
 
 ### Models and textures
+
+At the current time, our system only supports valid Json block models. Therefore we recommend to work with Blockbench for modeling. Textures can also be created and edited with Blockbench or with other image editors like GIMP. Due to the fact that there are plenty of tutorials on the internet on how the programs work, we will not go into detail on how to create models and textures. Only we will explain a few peculiarities that exist with the Json files in more detail.
+
+It is best that you do not model the signal as a whole. All parts that are later switchable, replaceable or have other functions must each be made as an extra model. These will then be combined in the model definition to a signal with the signal with the respective setting options.
+
+The textures should be stored in **textures/blocks/yourcontentpack/** and the models in **models/block/yourcontentpack/** to avoid overlaps with other CPs.
+There are still 2 special features for models. On the one hand a tintindex can be defined for a texture and on the other hand the texture variable in the [models definition](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#creating-a-model-definition) can be used for exchange textures.
 
 ***
 
