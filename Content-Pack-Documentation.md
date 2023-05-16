@@ -657,8 +657,8 @@ The "reset" setting is the configuration that is loaded when the route of the si
 }
 ```
 
-* <u> **currentSignal/**</u> is the name of the current signal system.
-* <u> **values/**</u> is a list of signalproperties (PROPERTY) and the corresponding values (ENUM).
+* <u> **currentSignal**</u> is the name of the current signal system.
+* <u> **values**</u> is a list of signalproperties (PROPERTY) and the corresponding values (ENUM).
 <u>important:</u>
 It is also recommended to set all other parts of the signal to an "OFFState". See the following example.
 
@@ -679,14 +679,161 @@ It is also recommended to set all other parts of the signal to an "OFFState". Se
 ```
 
 #### default config
+
 The "default" setting is loaded when the next signal does not exist or is a dummy signal, meaning it does not provide any additional information. 
 
+```json
+{
+    "currentSignal": "hvsignal",
+    "values": {
+        "speed(<.1) || speed(>.15)": ["stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "speed(==.1)": ["zs3.Z1", "stopsignal.HP2", "hphome.HP2", "hpblock.HP1"],
+        "speed(==.2)": ["zs3.Z2", "stopsignal.HP2", "hphome.HP2", "hpblock.HP1"],
+        "speed(==.3)": ["zs3.Z3", "stopsignal.HP2", "hphome.HP2", "hpblock.HP1"],
+        "speed(==.4)": ["stopsignal.HP2", "hphome.HP2", "hpblock.HP1"],
+        "speed(==.5)": ["zs3.Z5", "stopsignal.HP2", "hphome.HP2", "hpblock.HP1"],
+        "speed(==.6)": ["zs3.Z6", "stopsignal.HP2", "hphome.HP2", "hpblock.HP1"],
+        "speed(==.7)": ["zs3.Z7", "stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "speed(==.8)": ["zs3.Z8", "stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "speed(==.9)": ["zs3.Z9", "stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "speed(==.10)": ["zs3.Z10", "stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "speed(==.11)": ["zs3.Z11", "stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "speed(==.12)": ["zs3.Z12", "stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "speed(==.13)": ["zs3.Z13", "stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "speed(==.14)": ["zs3.Z14", "stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "speed(==.15)": ["zs3.Z15", "stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "true": ["distantsignal.VR0", "zs3v.OFF"],
 
+        "zs2value(A)": ["zs3.A"],
+        "zs2value(B)": ["zs3.B"],
+        "zs2value(C)": ["zs3.C"],
+        "...": ["..."],
+        "zs2value(ZS6)" : ["zs3.ZS6"],
+        "zs2value(ZS13)": ["zs3.ZS13"]
+    }
+}
+```
 
+* <u> **currentSignal**</u> is the name of the current signal system.
+* <u> **values**</u> is an assignment of signal box settings to a list of signal properties (PROPERTY) and their corresponding values (ENUM).
+<u>info:</u>
+In this case, the signal aspects should always be filtered based on the set speed in the route. If the speed is ≤ 0 or > 15, it means there is no speed restriction. The value "true" is always enabled. Additionally, the values for the additional signals will be set.
 
+#### change config
+The "change" setting is loaded when a target signal exists, providing information about its state, and the current signal reacts accordingly. Depending on the information received, the current signal needs to be configured on how it should respond.
+<u>info:</u>
+The ideal filename should include the names of both the current and target signals to distinguish them accordingly. Files can also be created for the merging of signal systems, such as from HV (current) to KS (next) signals.
 
+```json
+{
+    "currentSignal": "SIGNALSYSTEM",
+    "nextSignal": "SIGNALSYSTEM",
+    "savedPredicates": {
+        "VARIABLE...": "RELATION..."
+    },
+    "values": {
+        "map(VARIABLE)...": ["PROPPERTY.ENUM..."],
+        
+        "RELATION": ["PROPPERTY.ENUM..."],
 
+        "speed(XYZ)": ["PROPPERTY.ENUM..."],
 
+        "zs2value(XYZ)": ["PROPPERTY.ENUM..."]
+    }
+}
+```
+
+* <u> **currentSignal**</u> is the name of the current signal system.
+* <u> **nextSignal**</u> is the name of the next signal system.
+* <u> **savedPredicates**</u> can store conditions (RELATION) using the config() method in user-defined variables when there are code snippets that occur repeatedly but you don't want to rewrite them every time. This feature can be utilized to simplify the code and make it more efficient by reusing the saved conditions whenever needed. Can be exist.
+* <u> **values**</u> is an assignment of signal box settings to a list of signal properties (PROPERTY) and their corresponding values (ENUM).
+    * <u> **map(VARIABLE)**</u> retrieves the stored values (RELATION) for the respective variable, taking the information from the next signal. It allows you to access and use the saved values for further processing or decision-making based on the information provided by the next signal.
+    * <u> **RELATION**</u> specifies the condition directly using the config() method, taking the information from the next signal. 
+    * <u> **speed(XYZ)**</u> represents the set speed in the current route, taking the information from the current route.
+    * <u> **zs2value(XYZ)**</u> sets the subsidiary signal values for the current route. It takes the information from the current route.
+
+```json
+{
+    "currentSignal": "hvsignal",
+    "nextSignal": "hvsignal",
+    "savedPredicates": {
+        "stop": "config(stopsignal.HP0) || config(stopsignal.SHUNTING) || config(hphome.HP0) || config(hphome.HP0_ALTERNATE_RED) || config(hpblock.HP0)",
+        "drive": "config(stopsignal.HP1) || config(hphome.HP1) || config(hpblock.HP1)",
+        "slow": "config(stopsignal.HP2) || config(hphome.HP2)"
+    },
+    "values": {
+        "map(stop)": ["distantsignal.VR0", "zs3v.OFF"],
+        "map(drive)": ["distantsignal.VR1"],
+        "map(slow)": ["distantsignal.VR2"],
+        
+        "(config(zs3.Z1) || config(zs3plate.Z1))": ["zs3v.Z1"],
+        "(config(zs3.Z2) || config(zs3plate.Z2))": ["zs3v.Z2"],
+        "...": ["..."],
+        "(config(zs3.Z15) || config(zs3plate.Z15))": ["zs3v.Z15"],
+
+        "speed(<.1) || speed(>.15)": ["stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+        "speed(==.1)": ["zs3.Z1", "stopsignal.HP2", "hphome.HP2", "hpblock.HP1"],
+        "speed(==.2)": ["zs3.Z2", "stopsignal.HP2", "hphome.HP2", "hpblock.HP1"],
+        "...": ["..."],
+        "speed(==.15)": ["zs3.Z15", "stopsignal.HP1", "hphome.HP1", "hpblock.HP1"],
+
+        "zs2value(A)": ["zs3.A"],
+        "zs2value(B)": ["zs3.B"],
+        "zs2value(C)": ["zs3.C"],
+        "...": ["..."],
+        "zs2value(ZS6)" : ["zs3.ZS6"],
+        "zs2value(ZS13)": ["zs3.ZS13"],
+
+        "config(zs3.A)": ["zs3v.A"],
+        "config(zs3.B)": ["zs3v.B"],
+        "config(zs3.C)": ["zs3v.C"],
+        "...": ["..."]
+    }
+}
+```
+
+#### shunting config
+
+The "shunting" setting is used for shunting signals and main signals with shunting functions to indicate shunting movements.
+
+```json
+{
+    "currentSignal": "hvsignal",
+    "values": [
+        "stopsignal.SHUNTING"
+    ]
+}
+```
+
+* <u> **currentSignal**</u> is the name of the current signal system.
+* <u> **values**</u> is an assignment of signal box settings to a list of signal properties (PROPERTY) and their corresponding values (ENUM).
+
+#### subsidiary config
+
+The "subsidiary" setting specifies which subsidiary signals should be displayed when they are enabled. This setting is specifically used for the additional signals that can be directly activated by right-clicking on the signal.
+
+```json
+{
+    "currentSignal": "hvsignal",
+    "allStates": {
+        "ZS1": ["zs1.TRUE"],
+        "ZS7": ["zs7.TRUE"],
+        "ZS8": ["zs3.ZS8"],
+        "ZP9": ["zs3.ZP9"]
+    } 
+}
+```
+
+* <u> **currentSignal**</u> is the name of the current signal system.
+* <u> **allStates**</u> specifies the signal properties (PROPERTY) along with their corresponding values (ENUM) to be loaded for different subsidiary signals.
+
+In the "subsidiaryenums" section, you can add custom subsidiary signals in a separate file that can be manually activated. These signals can be defined in the subsidiary config for the respective signal systems. The entries in the following view are typically present by default, providing a set of standard subsidiary signals. However, you have the flexibility to add your own custom subsidiary signals to suit your specific requirements.
+
+```json
+{
+    "subsidiaryStates": ["ZS1", "ZS7", "ZS8", "ZP9"]
+}
+```
 
 ***
 
