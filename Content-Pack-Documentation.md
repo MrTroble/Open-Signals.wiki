@@ -1,6 +1,6 @@
 # Content Pack Documentation
 
-A german version of this documentation you can find [here](https://cdn.discordapp.com/attachments/873898817173483520/1078299975076810862/ContentPackTutorial-1.0.pdf).
+A german version of this documentation you can find [here](https://cdn.discordapp.com/attachments/873898817173483520/1107985580056399892/ContentPackTutorialV2.pdf).
 
 ## Table of contents
 
@@ -152,8 +152,9 @@ You have the following options:
 * Use tint indices
 * Add and set changeable textures for e.g. lamps
 * Add new placement tools
+* Add a damage value to the item and configuring it individually.
 * Configure new signals as you like
-* Render individual texts on signals
+* Render and adjust individual texts on signals, such as size, color, and positioning.
 * Add sounds to signals
 * Define a redstone output
 * Make signals compatible with the signal box
@@ -180,6 +181,8 @@ A CP is generally structured like a normal resource pack for Minecraft. Only we 
             * default/
             * reset/
             * shunting/
+            * subsidiary/
+            * subsidiaryenums/
         * signalsystems/
         * sounds/contentpackname/
         * textures/
@@ -195,10 +198,12 @@ A CP is generally structured like a normal resource pack for Minecraft. Only we 
 * <u> **modeldefinitions**</u> contains the files that control the behavior of your models. Should exist.
 * <u> **models**</u> contains all the models for the items and the signal parts that make up the overall model. Should exist.
 * <u> **signalconfigs**</u> contains possible configuration files for the signal boxes. Can exist.
-* <u> **change contains**</u> configurations that are used when setting a route. Can exist.
-* <u> **default contains**</u> configurations that are used when setting to an end block. Can exist.
-* <u> **reset contains**</u> configurations that are used when resolving routes. Can exist.
-* <u> **shunting contains**</u> configurations that are used when setting shunting routes. Can exist.
+* <u> **change**</u> contains configurations that are used when setting a route. Can exist.
+* <u> **default**</u> contains configurations that are used when setting to an end block. Can exist.
+* <u> **reset**</u> contains configurations that are used when resolving routes. Can exist.
+* <u> **shunting**</u> contains configurations that are used when setting shunting routes. Can exist.
+* <u> **subsidiary**</u> includes configurations for adding additional signals or signals with special instructions. Can exist.
+* <u> **subsidiaryenums**</u> here can new additional signals or signals with special instructions be defined in one or more files. Can exist.
 * <u> **signalsystems**</u> contains all definitions for the signal systems. Should exist.
 * <u> **sounds**</u> contains all sounds and their configurations. Can exist.
 * <u> **textures**</u> contains all textures that your block or item models need. Should exist.
@@ -219,7 +224,7 @@ In this chapter we describe how to create a CP. Thereby we explain the registrat
 The most sensible approach, in our opinion, is to first think about what signals you want to what signals you want to add. After that you should create the model and the corresponding textures including textures that should be replaced, e.g. for lamps. for lamps. If you use sounds, they can be added in the first steps, if possible, so that you can first steps, so that you have all the 'assets' you will need later. available. For the signals themselves you have to register your then selection-item and register the signal system with all its settings. After that the individual model parts must be put together and defined, how they behave, depending on the settings. behave, depending on the settings. Optionally, the signal system can then be made compatible with the signalbox and last but not least, language files must be written so that the display names in Minecraft are correct.
 
 First of all as <u>important</u> information:
-To avoid overlapping with other CPs, it is advisable to name your signal systems uniquely, e.g. 'jeronimo_hvsignal'. Therefore it is also advisable to create subfolders with your individual content pack name for the models and textures.
+To avoid overlapping with other CPs, it is advisable to name your signal systems uniquely, e.g. 'jeronimo_hvsignal'. Therefore it is also advisable to create subfolders with your individual content pack name for the models and textures. Also, in many other places, it should be noted that the names and values should be chosen uniquely to avoid overlaps with the main mod or other customizations. Please note that these names are only internal names and may not necessarily be the display names. The display names are created through language keys and language files.
 
 ***
 
@@ -234,12 +239,18 @@ If you want to create a new signal system, you have to register it. For this you
    "systemProperties": {
         "placementToolName": "NAME",
         "canLink": "BOOLEAN",
+        "defaultItemDamage": "INT",
         "defaultHeight": "INT",
         "customNameRenderHeight": "FLOAT",
         "offsetX": "FLOAT",
         "offsetY": "FLOAT",
         "signScale": "FLOAT",
         "signWidth": "FLOAT",
+        "autoscale": "BOOLEAN",
+        "textColor": "INT",
+        "doubleSidedText": {
+            "RELATION...": "BOOLEAN"
+        },
         "colors": [
             "COLOR..."
         ],
@@ -273,6 +284,7 @@ If you want to create a new signal system, you have to register it. For this you
             "defaultState": "BOOLEAN",
             "changeableStage": "STAGE",
             "autoname": "BOOLEAN",
+            "itemDamage": "INT",
             "dependencies": "RELATION..."
         }
     ]
@@ -290,6 +302,10 @@ If you create your own placementtools, please note that the names are stored in 
 * <u> **canLink**</u> specifies if you can link the signal to a controller or interlocking. Can be present. By default it is turned on (true), but can be turned off (false).
 ```json
 "canLink": false
+```
+* <u> **defaultItemDamage**</u> specifies the default amount of damage the item takes when signals are placed. This value is added to the damage value of the selected signal properties. An item has 100 damage points. It can exist and has a default value of 1. Only integers ≥ 0 are allowed.
+```json
+"defaultItemDamage": 1
 ```
 * <u> **defaultHeight**</u> specifies how big the signal is. Should be present. The default value is 1. It only integers ≥ 0 are allowed. Where 0 corresponds to a height of 1 block.
 ```json
@@ -314,6 +330,19 @@ If you create your own placementtools, please note that the names are stored in 
 * <u> **signWidth**</u> specifies the width of the text field in font pixels. Can be present. Is bound to the customNameRenderHeight. The default value is 22. Decimal numbers are allowed.
 ```json
 "signScale": 22
+```
+* <u> **autoScale**</u> determines whether the size of the rendered text should be automatically scaled. It can exist and has a default value of false, meaning it is turned off. However, it can also be enabled by setting it to true.
+```json
+"autoScale": false
+```
+* <u> **textColor**</u> represents the color of the rendered text. It can exist and only decimal numbers for colors are allowed. You can find the corresponding decimal value for a color on websites such as [Hexadecial / Decimal Colors](https://www.mathsisfun.com/hexadecimal-decimal-colors.html).
+For example, if you want to use the color white, you would set a decimal value of 16777215 or black has the value 0.
+```json
+"textColor": 16777215
+```
+* <u> **doubleSidedText**</u> specifies whether the text should be displayed on the other side of the specified signal. It can exist. You can make multiple entries for different signals if needed.
+```json
+"doubleSidedText": {"config(SH_HIGH.HIGH)": true}
 ```
 * <u> **colors**</u> is the color for tint indices in models. Can be present. The first number in the list is index 0, the second number is index 1, etc. The decimal numbers (16777215 - white) of the colors are allowed. The value of the color can be found on the website [Hexadecial / Decimal Colors](https://www.mathsisfun.com/hexadecimal-decimal-colors.html). We will discuss the tint index in more detail in [Models and textures](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#models-and-textures).
 ```json
@@ -370,6 +399,10 @@ or
 * <u> **autoname**</u> specifies whether to name the settings as specified in the game or whether to change them manually in the language file. Can be specified. Default value is 'false' so off.
 ```json
 "autoname": true
+```
+* <u> **itemDamage**</u> specifies the default amount of damage the item takes when placing signals. It considers the damage value of the signal system and other signal properties. An item has 100 damage points. It can exist and has a default value of 1. Only integers ≥ 0 are allowed.
+```json
+"itemDamage": 1
 ```
 * <u> **dependencies**</u> specifies to which conditions (RELATION) the signal property is bound. Can be present. The method is explained in more detail in [funtions](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#functions).
 ```json
@@ -589,7 +622,71 @@ The respective sound must still be registered in the **sounds.json**, which is l
 
 ### Signal Configs for the Signalbox
 
-Due to the fact that the interlockings are not yet usable in the current version, we will not go into further detail here. As soon as there is an update, we will publish an updated version of the documentation. will be published.
+To make the signals compatible with the signal box, it needs to be informed which signal aspects should be shown in which situations. First, the folder structure will be presented, and then we'll delve into the individual systems. For each signal system, a separate file needs to be created.
+
+#### Folder structure
+
+The files for the signal boxes are located in the following subfolders.
+
+* signalconfigs/
+    * change/
+    * default/
+    * reset/
+    * shunting/
+    * subsidiary/
+    * subsidiaryenums/
+
+* <u> **change/**</u> contains information on what the signal should display based on the aspect of the next signal.
+* <u> **default/**</u> contains information on what the signal should display when the next signal is a dummy signal.
+* <u> **reset/**</u>  contains information on what the signal should display when the route is being resetted.
+* <u> **shunting/**</u> contains information on what the signal should display when a shunting route is being set.
+* <u> **subsidiary/**</u> contains information for signals with special tasks or additional signals.
+* <u> **subsidiaryenums/**</u> is where new additional signals or signals with special tasks can be added if they haven't been defined elsewhere already.
+
+#### reset config
+
+The "reset" setting is the configuration that is loaded when the route of the signal is withdrawn. Therefore, it is recommended to always display a "Stop" aspect in this setting.
+
+```json
+{
+    "currentSignal": "SIGNALSYSTEM",
+    "values": [
+        "PROPERTY.ENUM...",
+        "PROPERTY.BOOLEAN..."
+    ]
+}
+```
+
+* <u> **currentSignal/**</u> is the name of the current signal system.
+* <u> **values/**</u> is a list of signalproperties (PROPERTY) and the corresponding values (ENUM).
+<u>important:</u>
+It is also recommended to set all other parts of the signal to an "OFFState". See the following example.
+
+```json
+{
+    "currentSignal": "hvsignal",
+    "values": [
+        "stopsignal.HP0",
+        "hphome.HP0",
+        "hpblock.HP0",
+        "distantsignal.VR0",
+        "zs3.OFF",
+        "zs3v.OFF",
+        "zs1.FALSE",
+        "zs7.FALSE"
+    ]
+}
+```
+
+#### default config
+The "default" setting is loaded when the next signal does not exist or is a dummy signal, meaning it does not provide any additional information. 
+
+
+
+
+
+
+
 
 ***
 
@@ -636,7 +733,7 @@ When bugs and errors occur, it is helpful to first look into the log file yourse
 
 ## Publishing the content pack
 
-We'll announce a recommendation for release later. But what we can already recommend is to upload the CP as a resource pack on CurseForge. If you let us know, we will [link](https://github.com/MrTroble/Open-Signals/wiki/Content-Packs) your pack to us as well.
+We'll announce a recommendation for release later. But what we can already recommend is to upload the CP as a resource pack on CurseForge. It would be desirable for you to share your CP with the community, as we also share our mod with the community and have an open-source approach. If you let us know, we will [link](https://github.com/MrTroble/Open-Signals/wiki/Content-Packs) your pack to us as well, as long as it adheres to our conventions.
 
 ***
 
