@@ -166,7 +166,7 @@ You have the following options:
 
 ## Structure of the Content Pack
 
-A CP is generally structured like a normal resource pack for Minecraft. Only we have additional folders for our systems. The exact explanation, what is responsible for what, follows in the next chapter. You can download a CP template [here](https://cdn.discordapp.com/attachments/873898817173483520/1107985595432718387/TestContentPackV2.zip).
+A CP is generally structured like a normal resource pack for Minecraft. Only we have additional folders for our systems. The exact explanation, what is responsible for what, follows in the next chapter. You can download a CP template [here](https://cdn.discordapp.com/attachments/873898817173483520/1108003899706712085/TemplateCPV2.zip).
 
 * assets/
     * opensignals/
