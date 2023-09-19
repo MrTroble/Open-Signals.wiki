@@ -1,5 +1,6 @@
 # Wiki
 ### [Home](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki)
+### [Configs](https://github.com/MrTroble/Open-Signals/wiki/Configuration)
 ## Items
 ### [Signal-Placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Placer)
 ### [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool)
