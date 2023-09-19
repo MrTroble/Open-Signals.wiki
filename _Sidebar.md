@@ -11,6 +11,9 @@
 ### [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
 ### [Combined Redstone Input]()
 ### [Redstone Output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output)
+## How to control a signal
+### [Signal Controller]()
+### [Signalbox]()
 ## Content Packs
 ### [Content Pack Docs](https://github.com/MrTroble/Open-Signals/wiki/Content-Pack-Documentation)
 ### [Content Pack List](https://github.com/MrTroble/Open-Signals/wiki/Content-Packs)
