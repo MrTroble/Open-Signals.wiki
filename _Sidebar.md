@@ -15,7 +15,7 @@
 * [General](https://github.com/MrTroble/Open-Signals/wiki/Signalbox#general)
 * [Create signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout)
 * [Configure signalbox](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config)
-* [Operating](https://github.com/MrTroble/Open-Signals/wiki/Signalbox#operating)
+* [Operating](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-operating)
 ### [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
 ### [Combined Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input)
 ### [Redstone Output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output)
