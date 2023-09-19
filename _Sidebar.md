@@ -7,6 +7,9 @@
 ### [Manipulator](https://github.com/MrTroble/Open-Signals/wiki/Manipulator-Item)
 ## Blocks
 ### [Signal-Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller)
+* [Manual Mode](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-manual)
+* [Redstone Mode](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-redstone)
+* [Redstone Input Mode](https://github.com/MrTroble/Open-Signals/wiki/Signal-Controller#mode-redstone-input)
 ### [Signalbox (Interlocking)](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
 ### [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
 ### [Combined Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input)
