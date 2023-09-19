@@ -1,51 +1,38 @@
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/controller.PNG)
 
-The **controller** is a block that can be used to control signals. There are several possibilities for this. On the one hand, the [linked](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) signal can be changed [manually](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-manual) via the GUI in the controller block, via a [script](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-scripting) in OpenComputers or with [Redstone](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-redstone) input.
+The **signal controller** is a block that can be used to control ***one*** signal. You can [link](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) only one signal to a signal controller, but you can link multiple controllers to one signal.
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/controller_world.png)
+If you want to implement more complex control of the signals, the [signalbox/interlocking](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox) is a better solution.
+
+The signal controller provides several modes to control a signal:
+* [Manual Mode](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-manual)
+* [Redstone Mode](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-redstone)
+* [Redstone Input Mode]()
+
+The mode can be set in the upper part of the GUI.
 
 ## Mode: Manual
+With manual mode, you can change signal parts individually directly through the GUI.
 
-In the manual mode, you can adjust the signal by clicking on the controller block. Then a GUI opens and by selecting the individual elements the signal can be adjusted. On the right side you can see a preview of the signal.
-
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/controller_manual.png)
-
-1. You can change between manual mode and redstone mode. OpenComputers integration is always available.
-
-2. You can adjust the signals aspects.
-
-3. You can see a preview of the signal. You can change preview mode with rightclick.
+![Manual Mode](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalcontroller.png)
 
 ## Mode: Redstone
+In the Redstone mode you have the possibility to enable a more complex control of the signals. You can create different profiles for this purpose. In the respective profile you individually set the signal aspects that are to be shown when the profile is active.
 
-In the redstone mode, you can control a signal via sided redstone signal to the controller.
+You can load several profiles with one signal controller by leading redstone signals from different directions to the signal controller block.
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/controller_redstone.png)
+There are Down, Up, North, South, West and East.
+
+You can then set per side of the block the profile to be loaded when the Redstone is active and the profile to be loaded when the Redstone is inactive.
+
+You select the respective side on the very right side of the GUI next to the preview and at the bottom you can then load the profiles there accordingly.
+
+Tip: You can also link multiple controllers with one signal.
+
+![](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/controller_redstonemode.png)
 
 
 
-1. You can change between manual mode and redstone mode. OpenComputers integration is always available.
-
-2. You can change the active profile.
-
-The Redstone mode is profile-based. You can define the signal aspect for different profiles.
-
-3. You can adjust the signal for the current profile.
-
-4. Here you can change the active side of controller (down, up, north, south, west and east).
-
-5. Here you can select the profile to be displayed when Redstone is On or Off for the selected side.
-
-6. Here you get a preview of the signal.
-
-This makes it theoretically possible to define 12 profiles and use them simultaneously.
-
-## Mode: [MUX](https://en.wikipedia.org/wiki/Multiplexer)
+## Mode: Redstone Input
 
 Currently not availabe
-
-## Mode: Scripting
-
-In order to use the scripting mode, the controller must be connected to a computer. Scripting mode also works when the controller is set to manual.
-
-See more information at [Open Computers Tutorial](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Open-Computers-Tutorial).
