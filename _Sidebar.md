@@ -4,7 +4,7 @@
 ### [Signal-Placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Placer)
 ### [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool)
 ### [Multi-Linking Tool]()
-### [Manipulator]()
+### [Manipulator](https://github.com/MrTroble/Open-Signals/wiki/Manipulator-Item)
 ## Blocks
 ### [Signal-Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller)
 ### [Signalbox (Interlocking)](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
