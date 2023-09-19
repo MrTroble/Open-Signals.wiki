@@ -8,19 +8,19 @@ Next, all signals and redstone IO already linked in the world must be associated
 ## Associate signals
 To associate a signal, right-click on the respective signal. Then the sidebar opens on the right. There you select **Configure**. A new window opens.
 
-![Sidebar]()
+![Sidebar](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_sidebar.png)
 
 Then go to the signal in the GUI and select the correct signal in the dropdown menu. (There is also a search function there). This is done for all signals.
 
 It is also possible to leave some signals unlinked, especially when it comes to exiting or entering a signalbox area, as so-called auxiliary or dummy signals.
 
-![Config signal]()
+![Config signal](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_signal.png)
 
 ## Speed
 
 If you want to indicate a speed (slow speed), you have to right-click on a path element between two signals and select 'Configure' in the sidebar. There you can change the 'Speed' value.
 
-![Config speed]()
+![Config speed](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_speed.png)
 
 ## Subsidiary signals
 
