@@ -14,7 +14,7 @@
 ## How to control a signal
 ### [Linking]()
 ### [Signal Controller]()
-### [Signalbox]()
+### [Signalbox/Interlocking]()
 ## Content Packs
 ### [Content Pack Docs](https://github.com/MrTroble/Open-Signals/wiki/Content-Pack-Documentation)
 ### [Content Pack List](https://github.com/MrTroble/Open-Signals/wiki/Content-Packs)
