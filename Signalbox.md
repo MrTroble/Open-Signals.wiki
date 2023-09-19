@@ -17,7 +17,7 @@ At 'Editor' you can edit the interlocking layout and add new elements.
 The 'Usage' mode is for the usage of the interlocking. There you can also link signals and Redstone IO from the world to the track layout. On the right side there is a tab for more info & help.
 
 
-![Signalbox Default]()
+![Signalbox Default](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_default.png)
 
 ## How to use
 
