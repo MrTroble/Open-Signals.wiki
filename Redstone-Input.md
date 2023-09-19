@@ -6,4 +6,7 @@ Redstone Inputs are used to automatically block or reset driving paths when the 
 
 The most important difference to the [Combined Redstone Input Block](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input) is that as soon as the train passes the Redstone Input Block, the route is directly blocked and/or resolved.
 
+
+You have to [link](https://github.com/MrTroble/Open-Signals/wiki/Linking-Tool) the redstone input block with the [signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox).
+
 ![Redstone Input](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/redstone_input.png)
