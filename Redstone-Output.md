@@ -1,10 +1,12 @@
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/redstone_out.png)
 
-With the **redstone input** block you can get redstone signals into the [signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox), e.g. to block or reset pathways.
+The **Redstone Output Block** emits a redstone signal as soon as a route is present at the corresponding position in the signalbox/interlocking.
 
-With **redstone output** is possible to change switches (points). Or you can place a redstone output next to a [signal controller](https://github.com/MrTroble/Open-Signals/wiki/Signal-Controller) and use this in redstone mode and load a profile. You have to [link](https://github.com/MrTroble/Open-Signals/wiki/Linking-Tool) the redstone output with the [signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox).
+This can be used to set switches, for example. Other things can also be controlled that require a respective redstone signal.
+
+You have to [link](https://github.com/MrTroble/Open-Signals/wiki/Linking-Tool) the redstone output with the [signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox).
 
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/redstone_out_world.png)
+![Inactive Redstone Output](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/redstone_out_world.png)
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/redstone_out_world_on.png)
+![Active Redstone Output](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/redstone_out_world_on.png)
