@@ -13,7 +13,7 @@
 * [Redstone Input Mode](https://github.com/MrTroble/Open-Signals/wiki/Signal-Controller#mode-redstone-input)
 ### [Signalbox (Interlocking)](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
 * [General](https://github.com/MrTroble/Open-Signals/wiki/Signalbox#general)
-* [Create signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox#create-signalbox-layout)
+* [Create signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout)
 * [Configure signalbox](https://github.com/MrTroble/Open-Signals/wiki/Signalbox#configure-signalbox)
 * [Operating](https://github.com/MrTroble/Open-Signals/wiki/Signalbox#operating)
 ### [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
