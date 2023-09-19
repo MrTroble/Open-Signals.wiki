@@ -12,6 +12,7 @@
 ### [Combined Redstone Input]()
 ### [Redstone Output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output)
 ## How to control a signal
+### [Linking]()
 ### [Signal Controller]()
 ### [Signalbox]()
 ## Content Packs
