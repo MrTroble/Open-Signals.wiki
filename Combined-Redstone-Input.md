@@ -6,4 +6,7 @@ Combined Redstone Inputs are used to automatically block or reset driving paths 
 
 The most important difference to the [Redstone Input Block](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) is that as soon as the train activates the Combined Redstone Input Block, the following route is blocked and only when the train has completely passed over it, the previous route is resolved with the given delay.
 
+
+You have to [link](https://github.com/MrTroble/Open-Signals/wiki/Linking-Tool) the combined redstone input block with the [signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox).
+
 ![Redstone Input](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/combi_redstone_input.png)
