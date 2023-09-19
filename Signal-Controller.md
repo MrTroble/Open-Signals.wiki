@@ -7,7 +7,7 @@ If you want to implement more complex control of the signals, the [signalbox/int
 The signal controller provides several modes to control a signal:
 * [Manual Mode](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-manual)
 * [Redstone Mode](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-redstone)
-* [Redstone Input Mode]()
+* [Redstone Input Mode](https://github.com/MrTroble/Open-Signals/wiki/Signal-Controller#mode-redstone-input)
 
 The mode can be set in the upper part of the GUI.
 
@@ -35,4 +35,9 @@ Tip: You can also link multiple controllers with one signal.
 
 ## Mode: Redstone Input
 
-Currently not availabe
+With the Redstone Input Mode, a profile can be loaded by an external redstone signal, similar to the [Redstone Mode](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-redstone). It is given by a linked [Redstone Input Block](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) or [Combined Redstone Input Block](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input). This external Redstone signal can be used to load one profile. This profile must be configured in the Redstone Mode tab.
+
+Tip: You can also link multiple controllers with one signal.
+
+Note:
+The system was intended for self-blocking signals by using two redstone inputs and two controllers. One redstone input at the affected signal, which sets it to stop when the train passes over it and one redstone input at the next signal, which sets the affected signal to drive again when the train passes over it.
