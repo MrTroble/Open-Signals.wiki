@@ -1,4 +1,4 @@
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/redstone_in.png)
+![](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/redstone_input_block.png)
 
 With the **Redstone Input** block you can get redstone signals into the [signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox).
 
