@@ -1,30 +1,33 @@
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal.PNG)
+With the **Signal Placer item** you can configure a signal of your choice and then place it in the world.
+By default, there are the **Signal Placer** and the **Sign Placer** items in the mod. If you have ContentPacks installed, there may also be items for each.
 
-With the **signal-placer** item, you can create a signal of your choice and then place it in the world. In addition to the signals, there are also signs in this mod, which are created with the [signalplate-placer](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalplate-Placer) item.
+![Signal Placer](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/placementtool.png)
+![Sign Placer](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signplacementtool.png)
 
-## GUI
+## Configure signal
+![Signal Placer GUI](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signplacer.png)
 
-You can create a signal by shift-right-clicking on a block with the signal-placer item. Then a GUI opens where you can configure the signal.
+With the top button you can change the signal system.
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_gui.PNG)
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_gui_2.PNG)
+Below that, there are different setting options depending on the signal system. Either as a drop-down menu or as a selection option. If you hover the mouse over the options and press shift, you can get more information.
 
-On 1, you can change the signal type.
+There may also be a text input field, which can be used to display a text on the signal. If you enter **[n]**, you create a line break.
+Depending on how many setting options there are, you can change the page in the lower area.
 
-On 2, you can customise the signal.
+On the right side there is a preview of the configured signal. If you hold down the left mouse button and move the mouse, you can also rotate the signal.
 
-On 3, you can change the page, if there are more options to customise the signal.
+In the drop-down menus you have a search function at the top.
 
-On 4, you get a preview of how the signal looks in the world.
+## Place signal
 
-On 5, you can give the signal a custom name, which is displayed on the signal in the game.
+![Signal](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_world.PNG)
 
-***
+When you have finished configuring the signal, you can close the GUI with ESC and the settings will be saved. Now you can place the signal in the world with a right click.
 
-When you have finished configuring the signal, close the GUI with ESC and the settings are written to the item. Now you can place the signal in the world by right-clicking.
+If the signal can have a name, you can always change it afterwards. To do this, hold the [manipulator item](https://github.com/MrTroble/Open-Signals/wiki/Manipulator-Item) in your hand and click on the lowest block of the signal.
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_world.PNG)
+## Control signal
 
-To finally make the signal " light up", you have to [link](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) it to a [controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller).
+To control the signal, you have to [link](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) it to a [signal controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller) or a [signalbox/interlocking](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox).
 
-You can rename signals with right click on the lowest block. Keep in mind, that the signal name will mostly displayed on it.
+
