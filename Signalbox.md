@@ -7,7 +7,7 @@ The **signalbox** is a block where you can create an interlocking (signalling co
 
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_world.PNG)
 
-## Editor
+## Create signalbox layout
 
 You can create a signal box layout by clicking 'Editor'.
 
@@ -27,7 +27,7 @@ In the settings view you have an overview of the connected signals. You can link
 
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_settings.PNG)
 
-## Edit
+## Configure signalbox
 
 But it is not enough to simply link the signal or redstone IO to the signalbox block. You have to associate the parts to the desired elements in the signal box overlay in order to work correctly. To link the signals in the world with those in the signal box, you have to right-click on the corresponding box in normal mode. Then a view with all elements in these boxes will open.
 
