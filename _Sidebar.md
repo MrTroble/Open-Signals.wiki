@@ -9,7 +9,7 @@
 ### [Signal-Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller)
 ### [Signalbox (Interlocking)](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
 ### [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
-### [Combined Redstone Input]()
+### [Combined Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input)
 ### [Redstone Output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output)
 ## Content Packs
 ### [Content Pack Docs](https://github.com/MrTroble/Open-Signals/wiki/Content-Pack-Documentation)
