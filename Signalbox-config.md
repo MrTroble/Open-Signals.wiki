@@ -18,7 +18,7 @@ It is also possible to leave some signals unlinked, especially when it comes to 
 
 ## Speed
 
-If you want to indicate a speed (slow speed), you have to right-click on a path element between two signals and select 'Configure' in the sidebar. There you can change the 'Speed' value.
+If you want to indicate a speed (slow speed), you have to right-click on a path element between two signals and select 'Configure' in the sidebar. The route element directly on the signal is not in the pathway and therefore does not work! There you can change the 'Speed' value.
 
 ![Config speed](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_speed.png)
 
@@ -39,7 +39,7 @@ But it is not enough to simply link the signal or redstone IO to the signalbox b
 
 If you have a signal, you have to select the right signal from the list. In the list were all parts which are conncted to the block. It is best to give each signal an individual name (custom name) to be able to distinguish them.
 
-If you want to limit the speed on a route (and this should then be displayed accordingly on the signal), a route element must be selected between the two signals. The route element directly on the signal is not in the pathway and therefore does not work!
+If you want to limit the speed on a route (and this should then be displayed accordingly on the signal), a route element must be selected between the two signals. 
 
 With [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) it is possible to change switches (points). Or you can place a [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) right next to a [signal controller](https://github.com/MrTroble/Open-Signals/wiki/Signal-Controller) and use this in redstone mode and load a profile.
 
