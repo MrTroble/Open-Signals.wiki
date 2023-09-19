@@ -1,8 +1,4 @@
-## Work in progress feature!
-
-This update is an alpha version and does not contain fully functional signal boxes. We ask you to test the system and give us feedback on functionality, bugs and features.
-
-## Functionality
+## General
 
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox.PNG)
 
