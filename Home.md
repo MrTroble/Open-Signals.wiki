@@ -24,7 +24,7 @@ Always make a backup of the world when updating.
 * Signal rotation by 22.5°
 * you can add your own signals with our contentpack system
 
-Here you can find explanations of the signals. [http://www.sh1.org/eisenbahn/s.htm](http://www.sh1.org/eisenbahn/s.htm) (english version)
+Here you can find explanations of the german signals. [http://www.sh1.org/eisenbahn/s.htm](http://www.sh1.org/eisenbahn/s.htm) (english version)
 
 Hier findest du eine Erklärung zu den Signalen. [http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm](http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm) (german version)
 
@@ -47,8 +47,6 @@ Train Mods
 * [Traincraft](https://www.curseforge.com/minecraft/mc-mods/traincraft)
 * [Real Train Mod](https://www.curseforge.com/minecraft/mc-mods/realtrainmod)
 * [Rails of War](https://www.curseforge.com/minecraft/mc-mods/rails-of-war)
-
-[OpenComputers](https://www.curseforge.com/minecraft/mc-mods/opencomputers)
 
 [Wireless Redstone](https://www.curseforge.com/minecraft/mc-mods/tc-wireless-redstone)
 
