@@ -1,4 +1,34 @@
-## Configure signalbox
+# Configure signalbox
+Once you have drawn the signalbox layout, you can go back to Usage mode.
+
+First you have to link the signals and redstone IO in the world with the signalbox using the [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) or [Multi Linking Tool](https://github.com/MrTroble/Open-Signals/wiki/Multi-Linking-Tool). So that the signalbox knows which blocks are assigned to it. You can find all linked blocks in the 'Linking' list.
+
+Next, all signals and redstone IO already linked in the world must be associated with the corresponding elements in the signalbox. To tell the signalbox where which signal is located.  In addition, further settings can then be adjusted.
+
+## Associate signals
+To associate a signal, right-click on the respective signal. Then the sidebar opens on the right. There you select **Configure**. A new window opens.
+
+![Sidebar]()
+
+Then go to the signal in the GUI and select the correct signal in the dropdown menu. (There is also a search function there). This is done for all signals.
+
+It is also possible to leave some signals unlinked, especially when it comes to exiting or entering a signalbox area, as so-called auxiliary or dummy signals.
+
+![Config signal]()
+
+## Speed
+
+If you want to indicate a speed (slow speed), you have to right-click on a path element between two signals and select 'Configure' in the sidebar. There you can change the 'Speed' value.
+
+![Config speed]()
+
+## Subsidiary signals
+
+## Redstone Outputs (switches)
+
+## Redstone Inputs (Blocking & Resetting)
+
+***
 
 But it is not enough to simply link the signal or redstone IO to the signalbox block. You have to associate the parts to the desired elements in the signal box overlay in order to work correctly. To link the signals in the world with those in the signal box, you have to right-click on the corresponding box in normal mode. Then a view with all elements in these boxes will open.
 
