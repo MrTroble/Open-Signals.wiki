@@ -2,9 +2,11 @@
 
 # Open Signals Wiki
 Welcome to the Open Signals Wiki!
-[Open Signals](https://www.curseforge.com/minecraft/mc-mods/open-signals) is a Minecraft mod that adds german and international railroad signals. The signals are compatible with all train mods. Open Signals is: [![Versions](http://cf.way2muchnoise.eu/versions/440990.svg)](https://www.curseforge.com/minecraft/mc-mods/open-signals)
+[Open Signals](https://www.curseforge.com/minecraft/mc-mods/open-signals) is a Minecraft mod that adds different railroad signals. These signals are compatible with all train mods or can run standalone. Open Signals is [![available for:](http://cf.way2muchnoise.eu/versions/440990.svg)](https://www.curseforge.com/minecraft/mc-mods/open-signals)
 
-PLEASE NOTE THAT THE MOD IS STILL IN DEVELOPMENT AND SO BUGS MAY OCCUR!
+*PLEASE NOTE THAT THE MOD IS STILL IN DEVELOPMENT AND SO BUGS MAY OCCUR!*
+
+**The new version of OpenSignals (3.x) is not compatible with the old versions (2.x).**
 
 ## Troubleshooting
 If you encounter any bugs or have any requests, feel free to open an [issue](https://github.com/MrTroble/Open-Signals/issues). Alternatively on our [Discord](https://discord.gg/Um97SHnrYp). The mod is still a work in progress, so problems may occur. If you find a problem, let us know, as we don't know all the bugs either.
@@ -16,7 +18,7 @@ Always make a backup of the world when updating.
     * manually with the signal controller (GUI)
     * via redstone
     * with our signalbox
-* Adjustable - With the signal placer you can assemble the signal to your wishes.
+* Fully adjustable - With the signal placer you can assemble the signal to your wishes.
 * Performance friendly
 * Fully functional even in far non-loaded chunks
 * Signal rotation by 22.5°
@@ -25,9 +27,6 @@ Always make a backup of the world when updating.
 Here you can find explanations of the signals. [http://www.sh1.org/eisenbahn/s.htm](http://www.sh1.org/eisenbahn/s.htm) (english version)
 
 Hier findest du eine Erklärung zu den Signalen. [http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm](http://www.tf-ausbildung.de/SignalbuchOnline/signalbuchonline.htm) (german version)
-
-## Future and upcoming Features
-You can find more information on our [Trello Board](https://trello.com/b/zhl9rABw/girmods).
 
 ## Videos
 Coming soon
@@ -62,10 +61,6 @@ Train Mods
 
 [Uhutown](https://github.com/Uhutown) - Junior-Dev
 
-[FGBxRamel](https://github.com/FGBxRamel) – Emotional Assistance
-
 [Der-Zauberer](https://github.com/Der-Zauberer) – Development and Design
-
-[codingbytimo](https://github.com/codingbytimo) – Junior-Dev (ret.)
 
 If you like our mod and you want to support us, you can donate [here](https://github.com/sponsors/MrTroble). Thank you very much. <3
