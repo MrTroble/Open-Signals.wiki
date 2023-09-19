@@ -1,5 +1,7 @@
 ![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/redstone_in.png)
 
-With the **redstone input** block you can get redstone signals into the [signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox), e.g. to block or reset pathways. You have to [link](https://github.com/MrTroble/Open-Signals/wiki/Linking-Tool) the redstone input with the [signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox).
+With the **Redstone Input** block you can get redstone signals into the [signalbox](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox).
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/redstone_in_world.png)
+Redstone Inputs are used to automatically block or reset driving paths when the train passed over it. They form the connection between the signal technology and the tracks. To get a redstone signal from the track, you need to get a sensor that outputs a redstone signal from the particular train mod you are using. Then you put the Redstone Input Block next to this sensor.
+
+![Redstone Input](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/redstone_input.png)
