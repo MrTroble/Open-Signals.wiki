@@ -2,12 +2,17 @@
 
 You can create a signal box layout by clicking 'Editor'.
 
-With the right mouse button you can select the element you want to place. There are straights, slopes, ends, platforms, railroad crossings, main (and distant) signals, distant signals, shunting signals and shunting stop boards. With 'R' you can rotate the element by 90 degree. With these elements you can create your individual look of your tracks.
+You can draw your interlocking in a 100 x 100 tile field. At info & help on the right you get all the information again.
 
-If you have a distant and main signal at the same signal, it is sufficient to only place a main signal in the grid. But if you want to shunt from the main signal, you must (ideally) place an additional shunting signal on the position of the main signal because the normal pathway and the shunting pathways are separeted systems.
+With the right mouse button you can select the element you want to place.
+There are straights, slopes, ends, platforms, railroad crossings, main signals, distant signals, shunting signals, shunting holding boards and track blocking signals.
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_editor.PNG)
+With 'R' you can rotate the element by 90 degree.
 
-With left click you can place or delete the element in the grid. With a click on 'Use' you save your layout and return to the normal view.
+If you have a multi-section signal, it is sufficient to only place a main signal in the grid. But if you want to shunt from the main signal, you must (ideally) place an additional shunting signal on the same position as the main signal because the normal pathway and the shunting pathways are separeted systems.
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_layout.PNG)
+With left click you can place or delete the element in the grid. With a click on 'Usage' you save your layout and return to the normal view.
+
+This allows the signalbox to be adapted according to individual requirements. We point out that only simpler things are presented and shown here. You can also represent more complex circumstances. However, not everything is possible, because the system can not take into consideration every single case.
+
+![Editor](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_editor.png)
