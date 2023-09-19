@@ -18,7 +18,9 @@ It is also possible to leave some signals unlinked, especially when it comes to 
 
 ## Speed
 
-If you want to indicate a speed (slow speed), you have to right-click on a path element between two signals and select 'Configure' in the sidebar. The route element directly on the signal is not in the pathway and therefore does not work! There you can change the 'Speed' value.
+If you want to indicate a speed (slow speed), you have to right-click on a path element between two signals and select 'Configure' in the sidebar. The route element directly on the signal is not in the pathway and therefore does not work!
+
+There you can change the 'Speed' value.
 
 ![Config speed](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_speed.png)
 
