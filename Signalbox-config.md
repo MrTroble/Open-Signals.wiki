@@ -4,16 +4,18 @@ Once you have drawn the signalbox layout, you can go back to Usage mode.
 First you have to link the signals and redstone IO in the world with the signalbox using the [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) or [Multi Linking Tool](https://github.com/MrTroble/Open-Signals/wiki/Multi-Linking-Tool). So that the signalbox knows which blocks are assigned to it. You can find all linked blocks in the 'Linking' list.
 
 Next, all signals and redstone IO already linked in the world must be associated with the corresponding elements in the signalbox. To tell the signalbox where which signal is located.  In addition, further settings like
-* [slow-speed]()
-* [redstone output (switches etc)]()
-* [redstone input (blocking & resetting)]()
-* [subsidiary signals (Zs signals)]()
+* [slow-speed](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#speed)
+* [redstone output (switches etc)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-outputs-switches)
+* [redstone input (blocking & resetting)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-inputs-blocking--resetting)
+* [subsidiary signals (Zs signals)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#subsidiary-signals-zs-signals)
 
 can then be adjusted.
 
 The settings are all stored in so-called nodes. Each tile has such a node and has different settings depending on the elements of the tile.
 
 In general, all settings must always be defined on a route so that they apply to it. A route always contains all the tiles between the start and destination signals, but not the start and destination signals themselves.
+
+**Tip: It is recommended to give the signals and redstone IO their own names to be able to distinguish them better in the signalbox.**
 
 ## Associate signals
 To associate a signal, right-click on the respective signal. Then the sidebar opens on the right. There you select **Configure**. A new window opens.
@@ -36,25 +38,41 @@ There you can set the 'Speed' value that should be displayed by the signals.
 
 ## Subsidiary signals (Zs signals)
 
+The subsidiary (additional) signals function in a similar way to speed and can contain 'additional information' that is to be shown at the signals. We will not discuss them in more detail at this point.
+
 ## Redstone Outputs (switches)
+If you want to realize switches ***[S]*** in the track, you can control them with a [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output). These give out a redstone signal as soon as they are activated, that means when a route is over the respective element. The redstone output can also control other things, there are no limits to your creativity.
 
 ## Redstone Inputs (Blocking & Resetting)
 
+[Redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) are used for blocking and resetting routes. A route can have several states. 
+* Either it is not set, then it and the contained elements are not active and the signals show stop.
+* The route is set, but not occupied by a train (**free**). Then it and the contained elements are active and the signals show drive.
+* The route is set and occupied with a train (**blocked**). Then it and the contained elements are active, but the start signal shows stop.
+
 ***
 
-But it is not enough to simply link the signal or redstone IO to the signalbox block. You have to associate the parts to the desired elements in the signal box overlay in order to work correctly. To link the signals in the world with those in the signal box, you have to right-click on the corresponding box in normal mode. Then a view with all elements in these boxes will open.
+To block a route ***[B]***, ideally there must be a blocking point on the first tile after the start signal. For this you have to set the corresponding redstone input as blocking. This will then block the entire route up to the destination signal.
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_setting_parts.PNG)
+***
 
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_setting_parts1.PNG)
+It is also possible to keep a route or a partial route blocked by permanently triggering a redstone input, e.g. when a train or wagon stops on a sensor. Then the part is not automatically resetted by a resetting point. This can be helpful when trains or train parts are parked.
 
+***
 
-If you have a signal, you have to select the right signal from the list. In the list were all parts which are conncted to the block. It is best to give each signal an individual name (custom name) to be able to distinguish them.
+A route can also be resetted ***[R]***. To do this, a resetting point must be located one tile before the destination signal in order to reset all elements that are still active. The train has then left the section and is free for the next train and a new route can be set.
 
-If you want to limit the speed on a route (and this should then be displayed accordingly on the signal), a route element must be selected between the two signals. 
+***
 
-With [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) it is possible to change switches (points). Or you can place a [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) right next to a [signal controller](https://github.com/MrTroble/Open-Signals/wiki/Signal-Controller) and use this in redstone mode and load a profile.
+It is also possible to reset a route in several parts (partial route resetting). In this case, a route is resetted up to the respective resetting point, which can be located in the middle of the route.
 
-With [redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) you can connect sensors to the signalbox, if you want to automatically block or unblock/reset a selected pathway.
-
-Now with the middle mouse button you save the settings and return to the default operating view.
+![BlockingAndResetting](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_blocking_resetting.png)
+![BlockingAndResetting1](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path1.png)
+![BlockingAndResetting2](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path2.png)
+![BlockingAndResetting3](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path3.png)
+![BlockingAndResetting4](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path4.png)
+![BlockingAndResetting5](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path5.png)
+![BlockingAndResetting6](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path6.png)
+![BlockingAndResetting7](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path7.png)
+![BlockingAndResetting8](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path8.png)
+![Station](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/station.png)
