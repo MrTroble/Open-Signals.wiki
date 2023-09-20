@@ -3,6 +3,7 @@
 # TODO
 
 ***
+# Depricated
 
 To adjust a train route, you must be in the default view and select the start box with (main-) signal and then the destination box with (main-) signal. Then a route between these signals should automatically be set and turn green if the two signals are connected by a track line. Then also all parts are automatically set to the correct position. 
 
