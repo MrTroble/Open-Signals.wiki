@@ -1,5 +1,5 @@
 # Configure signalbox
-Once you have drawn the signalbox layout, you can go back to Usage mode.
+Once you have drawn the [signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout), you can go back to Usage mode.
 
 First you have to link the signals and redstone IO in the world with the signalbox using the [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) or [Multi Linking Tool](https://github.com/MrTroble/Open-Signals/wiki/Multi-Linking-Tool). So that the signalbox knows which blocks are assigned to it. You can find all linked blocks in the 'Linking' list.
 
