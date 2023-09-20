@@ -15,4 +15,6 @@ With left click you can place or delete the element in the grid. With a click on
 
 This allows the signalbox to be adapted according to individual requirements. We point out that only simpler things are presented and shown here. You can also represent more complex circumstances. However, not everything is possible, because the system can not take into consideration every single case.
 
+The next step is to further [configure the signalbox](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config). In the process, the elements get associated.
+
 ![Editor](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_editor.png)
