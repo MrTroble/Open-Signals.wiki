@@ -3,6 +3,8 @@ Once you have drawn the [signalbox layout](https://github.com/MrTroble/Open-Sign
 
 First you have to link the signals and redstone IO in the world with the signalbox using the [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) or [Multi Linking Tool](https://github.com/MrTroble/Open-Signals/wiki/Multi-Linking-Tool). So that the signalbox knows which blocks are assigned to it. You can find all linked blocks in the 'Linking' list.
 
+![Linking List](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_linking.png)
+
 Next, all signals and redstone IO already linked in the world must be associated with the corresponding elements in the signalbox. To tell the signalbox where which signal is located.  In addition, further settings like
 * [slow-speed](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#speed)
 * [redstone output (switches etc)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-outputs-switches)
