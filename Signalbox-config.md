@@ -36,6 +36,8 @@ If you want to indicate a speed (slow speed), you have to right-click on a path 
 
 There you can set the 'Speed' value that should be displayed by the signals.
 
+If several speed elements are located in a route, the lowest digit is always assumed.
+
 ![Config speed](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_speed.png)
 
 ## Subsidiary signals (Zs signals)
