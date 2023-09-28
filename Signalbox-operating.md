@@ -20,7 +20,7 @@ If the Auto Pathway has been activated in the settings for the respective route/
 
 Switches can also be controlled manually. To do this, Manual Redstone Output must be selected in the Info & Help Panel. There you can select the desired switch from the list.
 
-## Substitute abd Additional Signals (Zs)
+## Substitute and Additional Signals (Zs)
 
 If a signal is selected with a right click, substitute and additional signals can also be set for it in the Info & Help Panel.
 In the Info & Help Panel there is also an overview of active Zs signals.
