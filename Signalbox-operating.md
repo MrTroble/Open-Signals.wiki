@@ -24,10 +24,3 @@ Switches can also be controlled manually. To do this, Manual Redstone Output mus
 
 If a signal is selected with a right click, substitute and additional signals can also be set for it in the Info & Help Panel.
 In the Info & Help Panel there is also an overview of active Zs signals.
-
-***
-# Depricated
-
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_adjusted.PNG)
-
-![](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signalbox_blocked.PNG)
