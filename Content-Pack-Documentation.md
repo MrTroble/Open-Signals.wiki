@@ -268,6 +268,9 @@ If you want to create a new signal system, you have to register it. For this you
         },
         "redstoneOutputs": {
             "RELATION..." : "PROPERTY"
+        },
+        "remoteRedstoneOutputs": {
+            "RELATION..." : "PROPERTY"
         }
     },
     "seProperties": [
@@ -367,9 +370,13 @@ For example, if you want to use the color white, you would set a decimal value o
         }
     }  
 ```
-* <u> **redstoneOutputs**</u> specifies under which conditions (RELATION) and which signal properties (PROPERTY) is bound. Can be present. Several entries can be made.
+* <u> **redstoneOutputs**</u> specifies under which conditions (RELATION) and which signal properties (PROPERTY) is bound. redstoneOutputs is when you interact with the signal directly, by right-clicking, to toggle a redstone output. Can be present. Several entries can be made.
 ```json
 "redstoneOutput": {"config(manual.TRUE)": "powered"}
+```
+* <u> **remoteRedstoneOutputs**</u> specifies under which conditions (RELATION) and which signal properties (PROPERTY) is bound. remoteRedstoneOutputs is when you interact with the signal via a signal controller to toggle a redstone output. Can be present. Several entries can be made.
+```json
+"remoteRedstoneOutput": {"config(manual.FALSE)": "powered"}
 ```
 * <u> **seProperties**</u> lists the individual signal properties (PROPERTY). Signal properties are the individual components on a signal that you should be able to set. Must be present. But can contain an empty list [ ] or several entries.
 
@@ -733,6 +740,8 @@ The ideal filename should include the names of both the current and target signa
     },
     "values": {
         "map(VARIABLE)...": ["PROPPERTY.ENUM..."],
+
+        "signalRepeater(true)": ["PROPPERTY.ENUM..."],
         
         "RELATION": ["PROPPERTY.ENUM..."],
 
@@ -748,6 +757,7 @@ The ideal filename should include the names of both the current and target signa
 * <u> **savedPredicates**</u> can store conditions (RELATION) using the config() method in user-defined variables when there are code snippets that occur repeatedly but you don't want to rewrite them every time. This feature can be utilized to simplify the code and make it more efficient by reusing the saved conditions whenever needed. Can be exist.
 * <u> **values**</u> is an assignment of signal box settings to a list of signal properties (PROPERTY) and their corresponding values (ENUM).
     * <u> **map(VARIABLE)**</u> retrieves the stored values (RELATION) for the respective variable, taking the information from the next signal. It allows you to access and use the saved values for further processing or decision-making based on the information provided by the next signal.
+    * <u> **signalRepeater(true)**</u> if the distant signal is a repeater, this can be set in the signal box. To ensure that the signal images are shown correctly, you must specify here what should be shown. signalRepeater(true) can be combined with map(VARIABLE).
     * <u> **RELATION**</u> specifies the condition directly using the config() method, taking the information from the next signal. 
     * <u> **speed(XYZ)**</u> represents the set speed in the current route, taking the information from the current route.
     * <u> **zs2value(XYZ)**</u> sets the subsidiary signal values for the current route. It takes the information from the current route.
@@ -764,7 +774,7 @@ The ideal filename should include the names of both the current and target signa
     "values": {
         "map(stop)": ["distantsignal.VR0", "zs3v.OFF"],
         "map(drive)": ["distantsignal.VR1"],
-        "map(slow)": ["distantsignal.VR2"],
+        "map(slow) && signalRepeater(true)": ["distantsignal.VR2"],
         
         "(config(zs3.Z1) || config(zs3plate.Z1))": ["zs3v.Z1"],
         "(config(zs3.Z2) || config(zs3plate.Z2))": ["zs3v.Z2"],
