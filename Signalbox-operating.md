@@ -12,6 +12,12 @@ If [blocking and resetting](https://github.com/MrTroble/Open-Signals/wiki/Signal
 
 Routes can also be reset manually. To do this, right-click on the tile in front of the actual route and then reset the route in the Info & Help panel.
 
+## Train Pathways
+
+## Shunting Pathways
+
+## Manual Control
+
 ## Auto Pathways
 
 If the Auto Pathway has been activated in the settings for the respective route/signal, it is automatically reset after occupation and dissolution.
@@ -24,3 +30,5 @@ Switches can also be controlled manually. To do this, Manual Redstone Output mus
 
 If a signal is selected with a right click, substitute and additional signals can also be set for it in the Info & Help Panel.
 In the Info & Help Panel there is also an overview of active Zs signals.
+
+## Counter
