@@ -657,31 +657,26 @@ The "reset" setting is the configuration that is loaded when the route of the si
 ```json
 {
     "currentSignal": "SIGNALSYSTEM",
-    "values": [
-        "PROPERTY.ENUM...",
-        "PROPERTY.BOOLEAN..."
-    ]
+    "values": {
+        "RELATION...": ["PROPERTY.ENUM..."],
+        "..."
+    }
 }
 ```
 
 * <u> **currentSignal**</u> is the name of the current signal system.
-* <u> **values**</u> is a list of signalproperties (PROPERTY) and the corresponding values (ENUM).
+* <u> **values**</u> is an assignment of interlocking settings and a list of signal properties (PROPERTY) and their corresponding value (ENUM). "true" is always active.
 <u>important:</u>
 It is also recommended to set all other parts of the signal to an "OFFState". See the following example.
 
 ```json
 {
     "currentSignal": "hvsignal",
-    "values": [
-        "stopsignal.HP0",
-        "hphome.HP0",
-        "hpblock.HP0",
-        "distantsignal.VR0",
-        "zs3.OFF",
-        "zs3v.OFF",
-        "zs1.FALSE",
-        "zs7.FALSE"
-    ]
+    "values": {
+        "true": ["stopsignal.HP0", "hphome.HP0", "hpblock.HP0", "distantsignal.VR0",
+        "zs3.OFF", "zs3v.OFF", "zs1.FALSE", "zs7.FALSE"],
+        "!config(HPTYPE.OFF)": ["distantsignal.OFF"]
+    }
 }
 ```
 
@@ -837,11 +832,36 @@ The "subsidiary" setting specifies which subsidiary signals should be displayed 
 * <u> **currentSignal**</u> is the name of the current signal system.
 * <u> **allStates**</u> specifies the signal properties (PROPERTY) along with their corresponding values (ENUM) to be loaded for different subsidiary signals.
 
-In the "subsidiaryenums" section, you can add custom subsidiary signals in a separate file that can be manually activated. These signals can be defined in the subsidiary config for the respective signal systems. The entries in the following view are typically present by default, providing a set of standard subsidiary signals. However, you have the flexibility to add your own custom subsidiary signals to suit your specific requirements.
+In the "subsidiaryenums" section, you can also add your own additional signals in a separate file, which can be activated manually and defined in the Subsidiary Config for the respective signal systems. The standard entries are always available. Several entries can be made.
 
 ```json
 {
-    "subsidiaryStates": ["ZS1", "ZS7", "ZS8", "ZP9"]
+    "subsidiaryStates": [
+        {
+            "name": "NAME",
+            "showSubsidiaryAtSignal": "SIGNALASPECT",
+            "isCountable": "BOOLEAN"
+        },
+        {
+        "..."
+        }
+    ]
+}
+```
+
+* <u> **name**</u> specifies the name of the subsidiary signal.
+* <u> **showSubsidiaryAtSignal**</u> specifies what the signal in the signal box should look like when the subsidiary signal is active. The following values can be entered: _SIGNAL_RED_, _SIGNAL\_GREEN_, _SIGNAL\_OFF_
+* <u> **isCountable**</u> specifies whether the counter should count the operation of this signal or not.
+
+```json
+{
+    "subsidiaryStates": [
+        {
+            "name": "Zs1",
+            "showSubsidiaryAtSignal": "SIGNAL_RED",
+            "isCountable": true
+        }
+    ]
 }
 ```
 
