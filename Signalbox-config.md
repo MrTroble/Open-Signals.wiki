@@ -80,3 +80,11 @@ It is also possible to reset a route in several parts (partial route resetting).
 ![BlockingAndResetting7](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path7.png)
 ![BlockingAndResetting8](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path8.png)
 ![Station](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/station.png)
+
+## Signal Repeater
+
+## Auto Pathways
+
+## Signalling Block System (Inter Signalbox Pathways)
+
+## Railroad Crossing
