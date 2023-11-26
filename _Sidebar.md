@@ -21,7 +21,7 @@
     * [Blocking & Resetting](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-inputs-blocking--resetting)
     * [Signal Repeater](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#signal-repeater)
     * [Auto Pathways](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#auto-pathways)
-    * [Signalling Block System](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#signalling-block-system-inter-signalbox-pathways)
+    * [Signalling Block System (Intersignalbox Pathways)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#signalling-block-system-inter-signalbox-pathways)
     * [Railroad Crossing](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#railroad-crossing)
 * [Operating](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-operating)
     * [Routing](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-operating#routing)
