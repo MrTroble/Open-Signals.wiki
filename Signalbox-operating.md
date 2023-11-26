@@ -14,11 +14,9 @@ Routes can also be reset manually. To do this, right-click on the tile in front 
 
 ## Auto Pathways
 
-## Manual Control
-
 If the Auto Pathway has been activated in the settings for the respective route/signal, it is automatically reset after occupation and dissolution.
 
-## Manual Redstone Outputs/manual switch control
+## Manual Control
 
 Switches can also be controlled manually. To do this, Manual Redstone Output must be selected in the Info & Help Panel. There you can select the desired switch from the list.
 
