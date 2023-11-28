@@ -82,9 +82,18 @@ It is also possible to reset a route in several parts (partial route resetting).
 ![Station](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/station.png)
 
 ## Signal Repeater
+By activating the signal repeater, it is possible to set the existing signal so that a corresponding auxiliary light is switched on if one is present.
+
+![SignalRepeater](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/SignalRepeater.png)
 
 ## Auto Pathways
+If the Auto Pathway has been activated in the settings for the respective route/signal, it is automatically reset after occupation and dissolution.
 
-## Signalling Block System (Inter Signalbox Pathways)
+## Signalling Block System (Inter-Signalbox-Pathways)
+Inter-Signalbox-Pathways are for pathways between signal boxes. This requires an outcoming connection in one signal box (yellow arrow for outgoing) and an incoming connection in another signal box (yellow arrow for incoming). Attention: The two arrows have different functions, but look the same!
+![Signalling Block System Arrows](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/Streckenblockpfeil.png)
 
 ## Railroad Crossing
+A timer can be set for level crossings, which delays the signals from moving. Values between 0 and 60 seconds can be set. If there are several level crossings with different times in a route, the longest time is assumed.
+
+![Railroad Crossing](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/RailroadCrossing.png)
