@@ -90,8 +90,20 @@ By activating the signal repeater, it is possible to set the existing signal so 
 If the Auto Pathway has been activated in the settings for the respective route/signal, it is automatically reset after occupation and dissolution.
 
 ## Signalling Block System (Inter-Signalbox-Pathways)
-Inter-Signalbox-Pathways are for pathways between signal boxes. This requires an outcoming connection in one signal box (yellow arrow for outgoing) and an incoming connection in another signal box (yellow arrow for incoming). Attention: The two arrows have different functions, but look the same!
+Inter-Signalbox-Pathways are for pathways between signal boxes. There can exist several connections between signal boxes and several signal boxes can be linked together. This requires an outcoming connection in one signal box (yellow arrow for outgoing) and an incoming connection in another signal box (yellow arrow for incoming). Attention: The two arrows have different functions, but look the same!
+
 ![Signalling Block System Arrows](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/Streckenblockpfeil.png)
+
+The following section describes how to set this.
+
+* The signal boxes must then be linked with each other using the Linking Tool. To do this, use SHIFT+click to save the target signal box to the tool and then link it normally to the start signal box.
+* In the destination signal box, a target signal must be selected for the incoming connection for the pathway to where it goes. To do this, the position x,y of the signal is selected in the signal box. The position of the signal can be obtained by clicking on a signal in the signal box on the right and the position is displayed at the top of the Info&Help bar.
+
+![Position](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/SignalCoords.png) ![InConnection](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/InConnection.png)
+
+* In the start signal box, the correct destination signal box must be selected for the outgoing connection. Then you have to go out and open the configuration again and then select the appropriate input connection (position) of the destination signal box.
+
+![OutConnection](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/OutConnection.png)
 
 ## Railroad Crossing
 A timer can be set for level crossings, which delays the signals from moving. Values between 0 and 60 seconds can be set. If there are several level crossings with different times in a route, the longest time is assumed.
