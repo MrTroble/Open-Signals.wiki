@@ -26,3 +26,6 @@ If a signal is selected with a right click, substitute and additional signals ca
 In the Info & Help Panel there is also an overview of active Zs signals.
 
 ## Counter
+The counter counts auxiliary operations of the signal box. These include manual route resolutions or the use of additional signals. The counter goes up to 1000 and then starts from the beginning.
+
+![Counter](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/Counter.png)
