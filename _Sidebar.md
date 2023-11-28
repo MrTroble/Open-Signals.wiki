@@ -22,6 +22,7 @@
     * [Signal Repeater](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#signal-repeater)
     * [Auto Pathways](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#auto-pathways)
     * [Signalling Block System (Inter-Signalbox Pathways)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#signalling-block-system-inter-signalbox-pathways)
+    * [Pathway Requester](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#pathway-requester)
     * [Railroad Crossing](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#railroad-crossing)
 * [Operating](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-operating)
     * [Routing](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-operating#routing)
@@ -32,6 +33,7 @@
 ### [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
 ### [Combined Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input)
 ### [Redstone Output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output)
+### [Pathway Requester](https://github.com/MrTroble/Open-Signals/wiki/Pathway-Requester)
 ## Content Packs
 ### [Content Pack Docs](https://github.com/MrTroble/Open-Signals/wiki/Content-Pack-Documentation)
 ### [Content Pack List](https://github.com/MrTroble/Open-Signals/wiki/Content-Packs)
