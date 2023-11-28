@@ -106,6 +106,7 @@ The following section describes how to set this.
 ![OutConnection](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/OutConnection.png)
 
 ## Pathway Requester
+See [Pathway Requester](https://github.com/MrTroble/Open-Signals/wiki/Pathway-Requester) for more informations.
 
 ## Railroad Crossing
 A timer can be set for level crossings, which delays the signals from moving. Values between 0 and 60 seconds can be set. If there are several level crossings with different times in a route, the longest time is assumed.
