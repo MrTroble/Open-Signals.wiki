@@ -332,7 +332,7 @@ If you create your own placementtools, please note that the names are stored in 
 ```
 * <u> **signWidth**</u> specifies the width of the text field in font pixels. Can be present. Is bound to the customNameRenderHeight. The default value is 22. Decimal numbers are allowed.
 ```json
-"signScale": 22
+"signWidth": 22
 ```
 * <u> **autoScale**</u> determines whether the size of the rendered text should be automatically scaled. It can exist and has a default value of false, meaning it is turned off. However, it can also be enabled by setting it to true.
 ```json
