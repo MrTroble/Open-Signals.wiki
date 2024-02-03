@@ -30,10 +30,12 @@
     * [Manual Control](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-operating#manual-control)
     * [Substitute and Additional Signals (Zs)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-operating#substitute-and-additional-signals-zs)
     * [Counter](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-operating#counter)
+    * [Train numbers](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-operating#train-number-system)
 ### [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
 ### [Combined Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input)
 ### [Redstone Output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output)
 ### [Pathway Requester](https://github.com/MrTroble/Open-Signals/wiki/Pathway-Requester)
+### [Train-number Block](https://github.com/MrTroble/Open-Signals/wiki/Train‐number-Block)
 ## Content Packs
 ### [Content Pack Docs](https://github.com/MrTroble/Open-Signals/wiki/Content-Pack-Documentation)
 ### [Content Pack List](https://github.com/MrTroble/Open-Signals/wiki/Content-Packs)
