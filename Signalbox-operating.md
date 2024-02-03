@@ -26,6 +26,19 @@ If a signal is selected with a right click, substitute and additional signals ca
 In the Info & Help Panel there is also an overview of active Zs signals.
 
 ## Counter
+
 The counter counts auxiliary operations of the signal box. These include manual route resolutions or the use of additional signals. The counter goes up to 1000 and then starts from the beginning.
 
 ![Counter](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/Counter.png)
+
+## Train-Number-System
+
+Train numbers can be entered on path elements blocked with trains via the train-number-system. These then also follow the train in the signalbox.
+
+![Train Numbers](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/trainnumber.png)
+
+Train numbers can be entered manually by right-clicking on an occupied (red) path element and selecting Configure. There is an input field for train numbers. Train numbers can also be deleted there using the X.
+
+![Train Number Config](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/trainnumber_config.png)
+
+
