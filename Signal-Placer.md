@@ -5,6 +5,8 @@ By default, there are the **Signal Placer** and the **Sign Placer** items in the
 ![Sign Placer](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signplacementtool.png)
 
 ## Configure signal
+To configure the signal, you can Shift+right-click on the floor with the item in your hand to open the GUI.
+
 ![Signal Placer GUI](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signplacer.png)
 
 With the top button you can change the signal system.
