@@ -19,6 +19,7 @@ A german version of this documentation you can find [here](https://cdn.discordap
     * [Creating a Model Definition](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#creating-a-model-definition)
     * [Adding sounds](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#adding-sounds)
     * [Signal Configs for the Signalbox](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#signal-configs-for-the-signalbox)
+    * [Signal bridges](https://github.com/MrTroble/Open-Signals/wiki/Content-Pack-Documentation/signalbridges)
     * [Creating language files](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#creating-language-files)
 * [Bringing the content pack into the game](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#bringing-the-content-pack-into-the-game)
 * [Bugs and errors](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#bugs-and-errors)
@@ -159,6 +160,7 @@ You have the following options:
 * Define a redstone output
 * Make signals compatible with the signal box
 * Use your creativity with the signals
+* Add your own signal bridges (blocks)
 
 ***
 
@@ -176,6 +178,7 @@ A CP is generally structured like a normal resource pack for Minecraft. Only we 
         * models/
             * block/contentpackname/
             * item/contentpackname/
+        * signalbridge/
         * signalconfigs/
             * change/
             * default/
@@ -197,6 +200,7 @@ A CP is generally structured like a normal resource pack for Minecraft. Only we 
 * <u> **lang**</u> contains the translation files to your settings and signals. Should exist.
 * <u> **modeldefinitions**</u> contains the files that control the behavior of your models. Should exist.
 * <u> **models**</u> contains all the models for the items and the signal parts that make up the overall model. Should exist.
+* <u> **signalbridge**</u> contains one or more files to register signal bridge blocks.
 * <u> **signalconfigs**</u> contains possible configuration files for the signal boxes. Can exist.
 * <u> **change**</u> contains configurations that are used when setting a route. Can exist.
 * <u> **default**</u> contains configurations that are used when setting to an end block. Can exist.
@@ -239,6 +243,7 @@ If you want to create a new signal system, you have to register it. For this you
    "systemProperties": {
         "placementToolName": "NAME",
         "canLink": "BOOLEAN",
+        "isBridgeSignal": "BOOLEAN",
         "defaultItemDamage": "INT",
         "defaultHeight": "INT",
         "customNameRenderHeight": "FLOAT",
@@ -305,6 +310,10 @@ If you create your own placementtools, please note that the names are stored in 
 * <u> **canLink**</u> specifies if you can link the signal to a controller or interlocking. Can be present. By default it is turned on (true), but can be turned off (false).
 ```json
 "canLink": false
+```
+* <u> **isBridgeSignal**</u> specifies whether the signal is for signal bridge available. May be present. Default is false.
+```json
+"isBridgeSignal": true
 ```
 * <u> **defaultItemDamage**</u> specifies the default amount of damage the item takes when signals are placed. This value is added to the damage value of the selected signal properties. An item has 100 damage points. It can exist and has a default value of 1. Only integers ≥ 0 are allowed.
 ```json
@@ -862,6 +871,74 @@ In the "subsidiaryenums" section, you can also add your own additional signals i
             "isCountable": true
         }
     ]
+}
+```
+
+***
+
+[To Top](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#content-pack-documentation)
+
+### Signalbridges
+
+To create your own signal bridge with your own blocks, these must be registered, as described below.
+
+Note: If you want to create your own signals or signal systems for signal bridges, the entry '"isBridgeSignal": true' must be added to the signal system file in the SystemProperties.
+
+The file can have any name and is structured as follows:
+
+Register signal bridge blocks
+```json
+{
+    "BLOCKNAME": {
+        "type": "TYPE"
+    },
+    "...": {
+    }
+}
+```
+
+* <u> **blockname**</u> specifies the name of the block. The name must be unique.
+* <u> **type**</u> specifies the type of signal bridge block. The following values can following values can be entered: BASE, MAST, MAST_HEAD, CANTILEVER, CANTILEVER_END
+
+Register signal bridge blocks example
+```json
+{
+    "signalbridge_mast": {
+        "type": "MAST"
+    },
+    "signalbridge_cantilever": {
+        "type: "CANTILEVER"
+    }
+}
+```
+
+Blockstate files must be created for the signal bridge blocks with the variants
+* facing = east,
+* facing = north,
+* facing = south,
+* facing = west.
+We will not go into blockstate files in detail here. You can find more information on the Internet if you look at how a standard Minecraft resource pack is structured. Or take a look at existing blockstate files in the signal mod. The following example is given:
+
+Example of a blockstate file for signal bridges
+```json
+{
+    "variants": {
+        "facing=east": {
+            "model": "opensignals:block/signalbridge/default/signalbridge_base",
+            "y": 90
+        },
+        "facing=north": {
+            "model": "opensignals:block/signalbridge/default/signalbridge_base"
+        },
+        "facing=south": {
+            "model": "opensignals:block/signalbridge/default/signalbridge_base",
+            "y": 180
+        },
+        "facing=west": {
+            "model": "opensignals:block/signalbridge/default/signalbridge_base",
+            "y": 270
+        }
+    }
 }
 ```
 
