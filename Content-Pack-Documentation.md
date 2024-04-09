@@ -1,6 +1,6 @@
 # Content Pack Documentation
 
-A german version of this documentation you can find [here](https://cdn.discordapp.com/attachments/873898817173483520/1227277378364117085/ContentPackTutorialV4.pdf).
+A german version of this documentation you can find [here](https://cdn.discordapp.com/attachments/873898817173483520/1227277378364117085/ContentPackTutorialV4.pdf?ex=6627d220&is=66155d20&hm=4df9828d9535506161fa036a91ed585688c5072659c9ef80e76b47a238a426d2&).
 
 ## Table of contents
 
