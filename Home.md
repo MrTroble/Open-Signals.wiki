@@ -57,7 +57,7 @@ Train Mods
 
 [Jeronimo](https://github.com/Jeronimo97) – Models and Textures, QA
 
-[Uhutown](https://github.com/Uhutown) - Junior-Dev
+[Uhutown](https://github.com/Uhutown) - 2end Dev
 
 [Der-Zauberer](https://github.com/Der-Zauberer) – Development and Design
 
