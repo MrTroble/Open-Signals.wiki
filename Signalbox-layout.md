@@ -1,5 +1,7 @@
 # Create signalbox layout
 
+# TODO: Rewrite!
+
 You can create a signal box layout by clicking 'Editor'.
 
 You can draw your interlocking in a 100 x 100 tile field. At info & help on the right you get all the information again.
