@@ -2,7 +2,7 @@
 
 ## Routing
 
-To set a route, first select the start signal and then the destination signal of the desired route. If there is a connection, the route will be set (it will turn green). Then all switches and signals will be set to the defined position. It is not possible to skip signals of the same type. It must be set from signal to signal.
+To set a route, first select the start signal and then the destination signal of the desired route with left click. If there is a connection, the route will be set (it will turn green). Then all switches and signals will be set to the defined position. It is not possible to skip signals of the same type. It must be set from signal to signal.
 
 A distinction is made between train routes and shunting routes.
 Train routes can be set from main signal to main signal and to buffer stop. All blocking signals in the train route are also set.
