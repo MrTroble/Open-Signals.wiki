@@ -16,6 +16,7 @@
 * [General](https://github.com/MrTroble/Open-Signals/wiki/Signalbox#general)
 * [Create signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout)
 * [Configure signalbox](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config)
+    * [Connect signals](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#connect-signals)
     * [Speed](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#speed)
     * [Zs Signals](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#subsidiary-signals-zs-signals)
     * [Switches](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-outputs-switches)
