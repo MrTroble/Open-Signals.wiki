@@ -1,3 +1,5 @@
+# TODO: Rewrite!
+
 # Configure signalbox
 Once you have drawn the [signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout), you can go back to Usage mode.
 
