@@ -5,16 +5,26 @@ With the Linking Tool you can link single objects. If you want to link multiple 
 ## How to link
 You can link
 * [Signal (lowest block)](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Placer)
+
+with 
+
+* [Signal Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller)
+
+Or a
+* [Signal (lowest block)](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Placer)
 * [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
 * [Combined Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input)
 * [Redstone Ouput](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output)
-* [Pathway Requester](https://github.com/MrTroble/Open-Signals/wiki/Pathway-Requester)
-* [Train-number Block](https://github.com/MrTroble/Open-Signals/wiki/Train%E2%80%90number-Block)
 
 with
-* [Signal Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller) or
 * [Signalbox/Interlocking](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
 
 Therefore you first right-click on the object you want to link and then on the block you want to link with.
 
-You can also link two signalboxes together. Therefore you first shift + right-click on the first signalbox.
+Or if you want to link a signalbox, you have to shift + right-click on it.
+* [Signalbox/Interlocking](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
+
+with
+* [Signalbox/Interlocking](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
+* [Pathway Requester](https://github.com/MrTroble/Open-Signals/wiki/Pathway-Requester)
+* [Train-number Block](https://github.com/MrTroble/Open-Signals/wiki/Train%E2%80%90number-Block)
