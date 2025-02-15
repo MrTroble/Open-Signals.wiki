@@ -6,6 +6,7 @@
 ### [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool)
 ### [Multi-Linking Tool](https://github.com/MrTroble/Open-Signals/wiki/Multi-Linking-Tool)
 ### [Manipulator](https://github.com/MrTroble/Open-Signals/wiki/Manipulator-Item)
+### [Signal Bridge Configurator](https://github.com/MrTroble/Open-Signals/wiki/Signal-Bridge-Configurator)
 ## Blocks
 ### [Signal-Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller)
 * [Manual Mode](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller#mode-manual)
