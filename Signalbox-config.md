@@ -118,3 +118,18 @@ See [Pathway Requester](https://github.com/MrTroble/Open-Signals/wiki/Pathway-Re
 A timer can be set for level crossings, which delays the signals from moving. Values between 0 and 60 seconds can be set. If there are several level crossings with different times in a route, the longest time is assumed.
 
 ![Railroad Crossing](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/RailroadCrossing.png)
+
+## Pathway Costs
+With additional pathwaycosts you can manipulate paths to manual control a prefer path. Lower costs will favor a path and higher costs will prevent a path.
+
+## Define presignals (distant signals)
+On a main signal you can select distant signals for this, which show the equivalent signal aspect. Distant signal will also show the equivalent signal aspect if there is a path over it.
+
+## Overlap (pass-through safety way)
+With "overlap" you select a tile until the overlap should go.
+
+With "Overlap reset" you can select a redstone input block which triggers the reset of the overlap after the "overlap reset-time" in seconds.
+
+
+
+![Overlap](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_overlap.png)
