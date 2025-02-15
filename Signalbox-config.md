@@ -1,27 +1,31 @@
-# TODO: Rewrite!
-
 # Configure signalbox
-Once you have drawn the [signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout), you can go back to Usage mode.
 
-First you have to link the signals and redstone IO in the world with the signalbox using the [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) or [Multi Linking Tool](https://github.com/MrTroble/Open-Signals/wiki/Multi-Linking-Tool). So that the signalbox knows which blocks are assigned to it. You can find all linked blocks in the 'Linking' list.
+## Linking List
+Once you have drawn the [signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout), you can go back to Operation mode.
+
+First you have to link the signals, redstone IO and other signalboxes in the world with the signalbox using the [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) or [Multi Linking Tool](https://github.com/MrTroble/Open-Signals/wiki/Multi-Linking-Tool). You can find all linked blocks in the tab 'Linking'.
 
 ![Linking List](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_linking.png)
 
-Next, all signals and redstone IO already linked in the world must be associated with the corresponding elements in the signalbox. To tell the signalbox where which signal is located.  In addition, further settings like
+## Connecting
+Next step, after all blocks are already linked, you have to connect them with the corresponding elements in the signalbox layout. To tell the signalbox where which signal is located.  In addition, further settings like
 * [slow-speed](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#speed)
 * [redstone output (switches etc)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-outputs-switches)
 * [redstone input (blocking & resetting)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-inputs-blocking--resetting)
 * [subsidiary signals (Zs signals)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#subsidiary-signals-zs-signals)
+* etc.
 
 can then be adjusted.
 
-The settings are all stored in so-called nodes. Each tile has such a node and has different settings depending on the elements of the tile.
+The settings are all stored in so-called nodes. Each tile has such a node and has different settings depending on the elements in the tile.
 
-In general, all settings must always be defined on a route so that they apply to it. A route always contains all the tiles between the start and destination signals, but not the start and destination signals themselves.
+In general, all settings must always be defined on a path between two signals so that they apply to it. A path always contains all the tiles between the start and destination signals, but not the start and destination signals themselves.
 
-**Tip: It is recommended to give the signals and redstone IO their own names to be able to distinguish them better in the signalbox.**
+**Tip 1: It is recommended to give the signals and redstone IO their own names to be able to distinguish them better in the signalbox.**
 
-## Associate signals
+**Tip 2: You can also link single elements first and connect them before you link others. You can also make additions and changes at any time.**
+
+## Connect signals
 To associate a signal, right-click on the respective signal. Then the sidebar opens on the right. There you select **Configure**. A new window opens.
 
 ![Sidebar](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_sidebar.png)
