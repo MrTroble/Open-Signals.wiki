@@ -1,5 +1,3 @@
-# TODO: Rewrite!
-
 # Operating
 
 ## Routing
@@ -14,32 +12,39 @@ If [blocking and resetting](https://github.com/MrTroble/Open-Signals/wiki/Signal
 
 Routes can also be reset manually. To do this, right-click on the tile in front of the actual route and then reset the route in the Info & Help panel.
 
+![Info and help panel](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/Counter.png)
+
+## Emergency
+With the emergency button all signals fall back to stop.
+
+## Redstone Outputs (Manual switch control)
+
+Switches can also be controlled manually. There you can select the desired switch from the list.
+
+## Saved Pathways
+
+Here is a list of all pathways that are being saved. You can delete them or show them up.
+
+## Counter
+
+The counter counts auxiliary operations of the signal box. These include manual route resolutions or the use of additional signals. The counter goes up to 1000 and then starts from the beginning.
+
 ## Auto Pathways
 
 If the Auto Pathway has been activated in the settings for the respective route/signal, it is automatically reset after occupation and dissolution.
-
-## Manual Control
-
-Switches can also be controlled manually. To do this, Manual Redstone Output must be selected in the Info & Help Panel. There you can select the desired switch from the list.
 
 ## Substitute and Additional Signals (Zs)
 
 If a signal is selected with a right click, substitute and additional signals can also be set for it in the Info & Help Panel.
 In the Info & Help Panel there is also an overview of active Zs signals.
 
-## Counter
-
-The counter counts auxiliary operations of the signal box. These include manual route resolutions or the use of additional signals. The counter goes up to 1000 and then starts from the beginning.
-
-![Counter](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/Counter.png)
-
 ## Train-Number-System
 
-Train numbers can be entered on path elements blocked with trains via the train-number-system. These then also follow the train in the signalbox.
+Train numbers can be entered on green or red path elements. These then also follow the train through the signalbox.
 
 ![Train Numbers](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/trainnumber.png)
 
-Train numbers can be entered manually by right-clicking on an occupied (red) path element and selecting Configure. There is an input field for train numbers. Train numbers can also be deleted there using the X.
+Train numbers can be entered manually by right-clicking on an occupied (red) path element and selecting "trainnumber". There is an input field for train numbers. Train numbers can also be deleted there using the X.
 
 ![Train Number Config](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/trainnumber_config.png)
 
