@@ -130,6 +130,7 @@ With "overlap" you select a tile until the overlap should go.
 
 With "Overlap reset" you can select a redstone input block which triggers the reset of the overlap after the "overlap reset-time" in seconds.
 
-
-
 ![Overlap](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_overlap.png)
+![Overlap](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_overlap.png)
+
+The overlap is the yellow path behind the destination signal, for safety purposes.
