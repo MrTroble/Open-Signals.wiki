@@ -8,9 +8,13 @@ You can link
 * [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
 * [Combined Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input)
 * [Redstone Ouput](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output)
+* [Pathway Requester](https://github.com/MrTroble/Open-Signals/wiki/Pathway-Requester)
+* [Train-number Block](https://github.com/MrTroble/Open-Signals/wiki/Train%E2%80%90number-Block)
 
 with
-* [Signal Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller)
+* [Signal Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller) or
 * [Signalbox/Interlocking](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
 
 Therefore you first right-click on the object you want to link and then on the block you want to link with.
+
+You can also link two signalboxes together. Therefore you first shift + right-click on the first signalbox.
