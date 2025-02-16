@@ -45,4 +45,4 @@ With Add/Edit you can add your signal to your bridge an change its position with
 
 ## Contentpack implementation
 
-You can add with the contentpack implementation your own bridge blocks for more customisation. Or you can create your own bridge-compatible signalsystems.
+You can add with the [contentpack implementation](https://github.com/MrTroble/Open-Signals/wiki/Content-Pack-Documentation) your own bridge blocks for more customisation. Or you can create your own bridge-compatible signalsystems.
