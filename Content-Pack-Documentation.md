@@ -1,7 +1,7 @@
 # Content Pack Documentation
 
 A german version of this documentation you can find [here](https://github.com/Jeronimo97/OpenSignalsWebAssets/blob/main/assets/ContentPackTutorial.pdf).
-
+Here you can find a template pack: [Template Pack](https://github.com/Jeronimo97/OpenSignalsWebAssets/raw/refs/heads/main/assets/TemplatePack.zip).
 ## Table of contents
 
 * [Introduction](https://github.com/MrTroble/Open-Signals/wiki/content-pack-documentation#introduction)
