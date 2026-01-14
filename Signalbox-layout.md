@@ -48,3 +48,4 @@ This allows the signalbox to be adapted according to individual requirements. We
 |Ne5|The Ne5 is like the Ne1 for 'Direct traffic control' operations. It is equal to an exit signal.|
 |Zs3 (speed indicator)|Is for standalone speed indicators.|
 |train number field|The train number field can show the train number.|
+|crossing element|Allows same-level track crossings. If you want different-level crossings, simply place two orthogonal straights|
