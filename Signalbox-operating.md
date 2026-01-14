@@ -27,7 +27,7 @@ Here is a list of all pathways that are being saved. You can delete them or show
 
 ## Counter
 
-The counter counts auxiliary operations of the signal box. These include manual route resolutions or the use of additional signals. The counter goes up to 1000 and then starts from the beginning.
+The counter counts auxiliary operations of the signal box. These include manual route reset or the use of subsidiary signals. The counter goes up to 9999 and then starts from the beginning.
 
 ## Auto Pathways
 
