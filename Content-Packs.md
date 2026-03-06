@@ -11,4 +11,5 @@ Contentpacks should be installed in `/minecraft folder/contentpacks/opensignals`
 |[H/V Kompaktsignale](https://www.curseforge.com/minecraft/texture-packs/h-v-kompaktsignale-fur-os)|TfLeon|german H/V Kompaktsignale|
 |[Hectometerstones](https://github.com/Jeronimo97/jeronimos_hectometerstone_pack/raw/main/jeronimos_hectometerstone_pack.zip)|Jeronimo|adds several hectometerstones|
 |[Plus Zs3](https://github.com/Skywalkervalle/plus_zs3/releases/download/Release/plus_zs3.zip)|Valle|adds different Signs from Germany|
-|[Hl-Dwarf Pack](https://github.com/Skywalkervalle/OpenSignals_Hl-Dwarf-CP/raw/main/hl-dwarf.zip)|Valle|adds different Hl dwarf Signals to your game
+|[Hl-Dwarf Pack](https://github.com/Skywalkervalle/OpenSignals_Hl-Dwarf-CP/raw/main/hl-dwarf.zip)|Valle|adds different Hl dwarf Signals to your game|
+|[Small Signals](https://www.curseforge.com/minecraft/texture-packs/small-signals)|Uhutown|adds small KS, HV and HL signals|
