@@ -11,7 +11,7 @@ with
 * [Signal Controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller)
 
 Or a
-* [Signal (lowest block)](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Placer)
+* [Signal](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Placer) (you need to click on the bottom block of the signal)
 * [Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input)
 * [Combined Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input)
 * [Redstone Ouput](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output)
