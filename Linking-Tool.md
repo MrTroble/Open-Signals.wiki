@@ -4,7 +4,7 @@ With the Linking Tool you can link single objects. If you want to link multiple 
 
 ## How to link
 You can link
-* [Signal (you need to click on the bottom block of the signal)](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Placer)
+* [Signal](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Placer) (you need to click on the bottom block of the signal)
 
 with 
 
