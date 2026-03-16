@@ -13,3 +13,4 @@ Contentpacks should be installed in `/minecraft folder/contentpacks/opensignals`
 |[Plus Zs3](https://github.com/Skywalkervalle/plus_zs3/releases/download/Release/plus_zs3.zip)|Valle|adds different Signs from Germany|
 |[Hl-Dwarf Pack](https://github.com/Skywalkervalle/OpenSignals_Hl-Dwarf-CP/raw/main/hl-dwarf.zip)|Valle|adds different Hl dwarf Signals to your game|
 |[Small Signals](https://www.curseforge.com/minecraft/texture-packs/small-signals)|Uhutown|adds small KS, HV and HL signals|
+|[Travel Helper](https://legacy.curseforge.com/minecraft/mc-addons/opensignals-travel-helper-cp)|Valle|adds zp9, brake and travel helper signals|
