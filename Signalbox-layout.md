@@ -1,4 +1,4 @@
-# Create signalbox layout
+# Creating signalbox layout
 
 <img alt="signalbox_editor" src="https://github.com/user-attachments/assets/d93e394f-fcd3-41b8-92c3-778d77a9f5b7" />
 
