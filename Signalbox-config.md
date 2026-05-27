@@ -27,14 +27,16 @@ With the 'x' button you can remove this linkage.
 <details>
 <summary> <h2>Connecting</h2> </summary>
 
-Next step, after all blocks are successfully linked, you need to tell which signal in the world is corresponding to which [signal](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config/signals) in signalbox.
+Next step, after all blocks are successfully linked, you need to tell which signal in the world is corresponding to which signal in signalbox.
 
 In this step you also adjust further settings like:
 
-* [slow-speed](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#switch-speed)
-* [redstone output (for switches etc)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-outputs-switches)
-* [redstone input (for blocking & resetting paths)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-inputs-blocking--resetting)
-* [subsidiary signals (Zs signals)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#subsidiary-signals-zs-signals)
+* slow-speed
+* redstone output (for switches or level crossings, etc.)
+* redstone input (for blocking & resetting paths)
+* subsidiary signals (Zs signals)
+* train number fields
+* intersignalbox pathways
 * etc.
 
 Therefore, go to 'Operation' mode. You can configure an element by right-clicking it. Then the sidebar should open. Click there on the 'Configure' button. A new window should open.\
