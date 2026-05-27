@@ -21,7 +21,7 @@ with
 
 Therefore you first right-click on the object you want to link and then on the block you want to link with.
 
-Or if you want to link a signalbox, you have to shift + right-click on it.
+Or if you want to link a signalbox with something else, you have to shift + right-click on it.
 * [Signalbox/Interlocking](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
 
 with
