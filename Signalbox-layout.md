@@ -6,7 +6,7 @@ You can create a signal box layout by clicking 'Editor'.
 
 You can draw your signalbox layout in a 100 x 100 tiles field.
 
-At info & help on the right you get more informations. On the bottom scroll bar you can select an element you want to place / remove. An explanation of all elements follow [bellow](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout#elements).
+At info & help on the right you get more informations. On the bottom scroll bar you can select an element you want to place / remove. An explanation of all elements follow [below](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout#elements).
 
 With 'R' you can rotate the element by 90 degree.
 
@@ -14,7 +14,7 @@ With left click you can place or delete the element in the grid.
 
 With a click on 'Operation' you save your layout and return to the operation view.
 
-Now if you have your signalbox layout. The next step is to [configure the signalbox](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config) where you also connect your signals in the world with the signals in your layout and do further adjustments.
+Now, if you have your signalbox layout, the next step is to [configure the signalbox](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config) where you also connect your signals in the world with the signals in your layout and do further adjustments.
 
 ## Specialities
 * If you have a multi-section signal, it is sufficient to only place a main signal in the grid.
