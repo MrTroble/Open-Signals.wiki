@@ -29,6 +29,6 @@ with
 * [Signalbox/Interlocking](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox)
 * [Pathway Requester](https://github.com/MrTroble/Open-Signals/wiki/Pathway-Requester)
 * [Train-number Block](https://github.com/MrTroble/Open-Signals/wiki/Train%E2%80%90number-Block)
-* [Monitor Block](https://github.com/MrTroble/Open-Signals/wiki/Monitor)
+* [Monitor Block](https://github.com/MrTroble/Open-Signals/wiki/Monitor-Block)
 
 ### By using a [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) or a [Multi-Linking Tool](https://github.com/MrTroble/Open-Signals/wiki/Multi-Linking-Tool).
