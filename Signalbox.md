@@ -21,6 +21,10 @@ The 'Operation' mode is for the normal operation of the signalbox.
 
 ## How to use
 
+* [Create your signalbox](https://github.com/MrTroble/Open-Signals/wiki/Create-Signalbox)
+
+* [Use your signalbox](https://github.com/MrTroble/Open-Signals/wiki/Use-Signalbox)
+
 [Here](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout) is explained how you create a signal box layout.
 
 [Here](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config) it is explained which configuration options you have and how to configure a signalbox to operation correctly.
