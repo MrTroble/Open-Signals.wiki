@@ -1,66 +1,215 @@
 # Configure signalbox
 
-## Linking List
-Once you have drawn the [signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout), you can go back to Operation mode.
+<details>
+<summary> <h2>Linking</h2> </summary>
 
-First you have to link the signals, redstone IO and other signalboxes in the world with the signalbox using the [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) or [Multi Linking Tool](https://github.com/MrTroble/Open-Signals/wiki/Multi-Linking-Tool). You can find all linked blocks in the tab 'Linking'.
+Once you have drawn the [signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout), you can go back to 'Operation' mode.
 
-![Linking List](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_linking.png)
+First you have to [link](https://github.com/MrTroble/Open-Signals/wiki/How-to-link) the signals, redstone IO and other signalboxes in the world with the signalbox using the [Linking Tool](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) or [Multi Linking Tool](https://github.com/MrTroble/Open-Signals/wiki/Multi-Linking-Tool). You can find all linked blocks in the 'Linking' tab.
 
-## Connecting
-Next step, after all blocks are already linked, you have to connect them with the corresponding elements in the signalbox layout. To tell the signalbox where which signal is located.  In addition, further settings like
-* [slow-speed](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#speed)
-* [redstone output (switches etc)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-outputs-switches)
-* [redstone input (blocking & resetting)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-inputs-blocking--resetting)
+There you can sort by the type of block element. You can also search for a specific linkage.
+
+With the 'x' button you can remove this linkage.
+
+|Symbol|Type|
+|---|---|
+|<img alt="image" src="https://github.com/user-attachments/assets/b658b0e0-f227-4a1f-96bd-2f48d6dec32c" />|Signal|
+|<img alt="image" src="https://github.com/user-attachments/assets/b6a91095-3970-4a58-a88a-dad770a208bc" />|Redstone Input|
+|<img alt="image" src="https://github.com/user-attachments/assets/3da6a31f-7b30-48dd-a48c-051c50fcd83c" />|Redstone Output|
+|<img alt="image" src="https://github.com/user-attachments/assets/a3ae4568-0489-4a3f-93a2-f4882c23d1d8" />|Signalbox|
+
+<img alt="image" src="https://github.com/user-attachments/assets/d7a62c18-13fd-4c8d-a5d6-2164b1dbd8b4" />
+
+</details>
+
+---
+
+<details>
+<summary> <h2>Connecting</h2> </summary>
+
+Next step, after all blocks are successfully linked, you need to tell which signal in the world is corresponding to which [signal](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config/signals) in signalbox.
+
+In this step you also adjust further settings like:
+
+* [slow-speed](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#switch-speed)
+* [redstone output (for switches etc)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-outputs-switches)
+* [redstone input (for blocking & resetting paths)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-inputs-blocking--resetting)
 * [subsidiary signals (Zs signals)](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#subsidiary-signals-zs-signals)
 * etc.
 
-can then be adjusted.
+Therefore, go to 'Operation' mode. You can configure an element by right-clicking it. Then the sidebar should open. Click there on the 'Configure' button. A new window should open.\
+With right-click or the 'Back' button you can close the configuration window.
 
-The settings are all stored in so-called nodes. Each tile has such a node and has different settings depending on the elements in the tile.
+<img alt="image" src="https://github.com/user-attachments/assets/0c64bb0d-541a-4151-ac40-61c0d546c4c8" />
 
-In general, all settings must always be defined on a path between two signals so that they apply to it. A path always contains all the tiles between the start and destination signals, but not the start and destination signals themselves.
 
-**Tip 1: It is recommended to give the signals and redstone IO their own names to be able to distinguish them better in the signalbox.**
+**<ins>NOTE:</ins>** The settings are all stored in so-called nodes. Each tile has such a node and has different settings depending on the elements in the tile.
 
-**Tip 2: You can also link single elements first and connect them before you link others. You can also make additions and changes at any time.**
+**<ins>TIP 1:</ins>** It is recommended to give the signals and redstone IO their own names to be able to distinguish them better in the signalbox.
 
-## Connect signals
-To associate a signal, right-click on the respective signal. Then the sidebar opens on the right. There you select **Configure**. A new window opens.
+**<ins>TIP 2:</ins>** You can also link single elements first and connect them before you link others. You can also make additions and changes at any time.
 
-![Sidebar](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_sidebar.png)
+---
 
-Then go to the signal in the GUI and select the correct signal in the dropdown menu. (There is also a search function there). This is done for all signals.
+<details>
+<summary> <h2>Main signal</h2> </summary>
 
-It is also possible to leave some signals unlinked, especially when it comes to exiting or entering a signalbox area, as so-called auxiliary or dummy signals.
+<img alt="image" src="https://github.com/user-attachments/assets/15cb4f94-2175-4dc2-aa38-27ba2f83aab1" />
 
-![Config signal](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_signal.png)
+1. **Signal:** Here you can select your associated signal from the dropdown menu (There is also a searchbar).\
+**<ins>TIP:</ins>** It is also possible to leave some signals unassociated, especially when they should be signals for exiting or entering a signalbox area, so-called auxiliary or dummy signals.
+2. **Define Presignal:** [Optional] Here you can select a related distant signal.\
+**<ins>TIP:</ins>** If there is an active pathway over a distant signal, the distant signal also get changed. So you don't need to define always a distant signal. 
+3. **Overlap:** [Advanced] With overlap you can define the point until the overlap should go behind the main signal. The overlap is the yellow path behind the destination signal, for safety purposes.
+4. **Overlap reset:** [Advanced] Select a redstone input which triggers the reset of the overlap.
+5. **Delay-overlap-reset:** [Advanced] Is time in seconds until the overlap reset should be executed.
+6. **Can be skipped:** [Advanced] Says, if the signal should be skippable.
 
-## Speed
+</details>
 
-If you want to indicate a speed (slow speed), you have to right-click on a path element between two signals and select 'Configure' in the sidebar. The route element directly on the signal is not in the pathway and therefore does not work!
+---
 
-There you can set the 'Speed' value that should be displayed by the signals.
+<details>
+<summary> <h2>Distant signal</h2> </summary>
 
-If several speed elements are located in a route, the lowest digit is always assumed.
+<img alt="image" src="https://github.com/user-attachments/assets/450f7685-d72a-4710-8f12-1c326e48479f" />
 
-![Config speed](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_speed.png)
+1. **Signal:** Here you can select your associated (distant) signal from the dropdown menu (There is also a searchbar).\
+2. **Signal repeater:** Says, if the distant signal should be a distant repeater signal.
 
-## Subsidiary signals (Zs signals)
+</details>
 
-The subsidiary (additional) signals function in a similar way to speed and can contain 'additional information' that is to be shown at the signals. We will not discuss them in more detail at this point.
+---
 
-## Redstone Outputs (switches)
-If you want to realize switches ***[S]*** in the track, you can control them with a [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output). These give out a redstone signal as soon as they are activated, that means when a route is over the respective element. The redstone output can also control other things, there are no limits to your creativity.
+<details>
+<summary> <h2>Shunting signal</h2> </summary>
 
-## Redstone Inputs (Blocking & Resetting)
+<img alt="image" src="https://github.com/user-attachments/assets/42efac21-8018-491f-ac9a-6182f91591a7" />
 
-[Redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) are used for blocking and resetting routes. A route can have several states. 
-* Either it is not set, then it and the contained elements are not active and the signals show stop.
-* The route is set, but not occupied by a train (**free**). Then it and the contained elements are active and the signals show drive.
-* The route is set and occupied with a train (**blocked**). Then it and the contained elements are active, but the start signal shows stop.
+1. **Signal:** Here you can select your associated (distant) signal from the dropdown menu (There is also a searchbar).\
+2. **Can be skipped:** [Advanced] Says, if the signal should be skippable.
 
-***
+</details>
+
+---
+
+<details>
+<summary> <h2>Track</h2> </summary>
+
+<img alt="image" src="https://github.com/user-attachments/assets/f4cbe6d6-4ae7-4d92-b2a9-7c9ae2686f2d" />
+
+1. **Redstone Output:** This gives out a redstone signal at the associated [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) as soon as it is activated, through an active pathway. E.g. for switches. The redstone output can also control other things, there are no limits to your creativity.
+2. **Blocking & Resetting:** This 'reads' a redstone signal from [Redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input), which are used for blocking and resetting pathways. A pathway can have several states:
+    * Either it is not set, then it and the contained elements are not active and the signals show stop.
+    * The route is set, but not occupied by a train (**free**). Then it and the contained elements are active and the signals show drive.
+    * The route is set and occupied with a train (**blocked**). Then it and the contained elements are active, but the start signal shows stop.
+4. **Zs Signals:** [Advanced] The subsidiary (additional) signals function in a similar way to speed and can contain 'additional information' like direction indicator that is to be shown at the signals. (We will not discuss them at this point.)
+5. **Speed:** There you can set the speed value that should be displayed by the signals, e.g. for switches. The speed is the entered number x10 (5 means 50 km/h)\
+**<ins>NOTE:</ins>** If several speed elements are located in a pathway, the lowest value is always assumed.
+6. **Additional pathway costs:** [Advanced] With additional pathway costs you can manipulate the path algorithm to manual control a prefer path. Lower costs will favor a path and higher costs will prevent a path.
+7. **Zs6:** [Advanced] This indicates if the track leads into the wrong side of tracks.
+
+**<ins>IMPORTANT:</ins>** The path element at the same location with the signal isn't part of the pathway and will not work for this signal!
+
+</details>
+
+---
+
+<details>
+<summary> <h2>Level crossing</h2> </summary>
+
+<img alt="image" src="https://github.com/user-attachments/assets/95cc567e-d5eb-4252-8c38-fe193bf2284c" />
+
+1. **Delay time:** Here you can set a delay time in seconds, how delayed the pathway should be setted. In this time your level crossing redstone logic can work.
+
+For activating level crossings barriers and lights use in addition a [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) on a track element.
+
+If there are several level crossings with different times in a route, the longest time is assumed.
+
+</details>
+
+---
+
+<details>
+<summary> <h2>Standalone speed indicator</h2> </summary>
+
+<img alt="image" src="https://github.com/user-attachments/assets/4be67117-e4cf-46f5-b9b0-90f6ed6d05aa" />
+
+1. **Signal:** [Advanced] Here you can select your standalone associated subsidiary (additional) signals from the dropdown menu (There is also a searchbar.) (We will not discuss them at this point.)
+
+</details>
+
+---
+
+<details>
+<summary> <h2>Train number</h2> </summary>
+
+<img alt="image" src="https://github.com/user-attachments/assets/d67a8600-b397-42f2-a364-2b0569762145" />
+
+1. **Connect trainnumber:** Select a track from which the given trainnumber should be displayed.
+
+</details>
+
+---
+
+<details>
+<summary> <h2>Intersignalbox incoming connection</h2> </summary>
+
+<img alt="image" src="https://github.com/user-attachments/assets/b4552991-c39d-42c0-8550-d56804353ddf" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/6ba29b33-8af2-47c6-8f41-0748a388694e" />
+
+1. **Incoming connection:** Select the destination signal from the incoming pathways. (Close with the back button at top.)
+
+Inter-Signalbox-Pathways are for pathways between signalboxes. There can exist several connections between signalboxes and several signalboxes can be linked together. This requires an outcoming connection in one signalbox (yellow arrow for outgoing) and an incoming connection in another signalbox (yellow arrow for incoming).
+
+</details>
+
+---
+
+<details>
+<summary> <h2>Intersignalbox outgoing connection</h2> </summary>
+
+<img alt="image" src="https://github.com/user-attachments/assets/99a06791-9eab-4d64-88f3-fe0266463f2b" />
+
+1. **Signalbox:** Select the linked signalbox to which the outgoing pathway should leads.
+2. **Incoming connection:** Select the entry point coordinates for the corresponding connection. Therefore:
+    * Go to the other signalbox and right-click on the corresponding incoming connection. In the info panel at the right are the coordinates displayed. You need these.
+
+<img alt="image" src="https://github.com/user-attachments/assets/b5232bf4-1efc-4dff-97fa-371e4368cadc" />
+
+Inter-Signalbox-Pathways are for pathways between signalboxes. There can exist several connections between signalboxes and several signalboxes can be linked together. This requires an outcoming connection in one signalbox (yellow arrow for outgoing) and an incoming connection in another signalbox (yellow arrow for incoming).
+
+</details>
+
+---
+
+<details>
+<summary> <h2>Others</h2> </summary>
+
+* Track end
+* Plattform
+* Shunting holding sign
+* Track blocking sign
+* Dead signal
+* Ne1
+* Ne5
+
+have no further settings.
+
+</details>
+
+</details>
+
+---
+
+---
+
+<details>
+<summary> <h2>Features</h2> </summary>
+
+<details>
+<summary> <h2>Blocking & Resetting</h2> </summary>
 
 To block a route ***[B]***, ideally there must be a blocking point on the first tile after the start signal. For this you have to set the corresponding redstone input as blocking. This will then block the entire route up to the destination signal.
 
@@ -87,50 +236,41 @@ It is also possible to reset a route in several parts (partial route resetting).
 ![BlockingAndResetting8](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path8.png)
 ![Station](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/station.png)
 
-## Signal Repeater
-By activating the signal repeater, it is possible to set the existing signal so that a corresponding auxiliary light is switched on if one is present.
+</details>
 
-![SignalRepeater](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/SignalRepeater.png)
+---
 
-## Auto Pathways
-If the Auto Pathway has been activated in the settings for the respective route/signal, it is automatically reset after occupation and dissolution.
+<details>
+<summary> <h2>Signalling Block System (Inter-Signalbox-Pathways)</h2> </summary>
 
-## Signalling Block System (Inter-Signalbox-Pathways)
-Inter-Signalbox-Pathways are for pathways between signal boxes. There can exist several connections between signal boxes and several signal boxes can be linked together. This requires an outcoming connection in one signal box (yellow arrow for outgoing) and an incoming connection in another signal box (yellow arrow for incoming). Attention: The two arrows have different functions, but look the same!
-
-![Signalling Block System Arrows](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/Streckenblockpfeil.png)
+Inter-Signalbox-Pathways are for pathways between signal boxes. There can exist several connections between signal boxes and several signal boxes can be linked together. This requires an outcoming connection in one signal box (yellow arrow for outgoing) and an incoming connection in another signal box (yellow arrow for incoming).
 
 The following section describes how to set this.
 
-* The signal boxes must then be linked with each other using the Linking Tool. To do this, use SHIFT+click to save the target signal box to the tool and then link it normally to the start signal box.
-* In the destination signal box, a target signal must be selected for the incoming connection for the pathway to where it goes. To do this, the position x,y of the signal is selected in the signal box. The position of the signal can be obtained by clicking on a signal in the signal box on the right and the position is displayed at the top of the Info&Help bar.
+* The signalboxes must then be linked with each other using the Linking Tool. To do this, use SHIFT+click to save the target signal box to the tool and then link it normally to the start signal box.
+* In the incoming signalbox, a target signal must be selected for the incoming connection for the pathway to where it goes. To do this, the position x,y of the signal is selected in the signal box. The position of the signal can be obtained by clicking on a signal in the signal box on the right and the position is displayed at the top of the Info&Help bar.
 
-![Position](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/SignalCoords.png) ![InConnection](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/InConnection.png)
+<img alt="image" src="https://github.com/user-attachments/assets/b4552991-c39d-42c0-8550-d56804353ddf" />
 
-* In the start signal box, the correct destination signal box must be selected for the outgoing connection. Then you have to go out and open the configuration again and then select the appropriate input connection (position) of the destination signal box.
+<img alt="image" src="https://github.com/user-attachments/assets/6ba29b33-8af2-47c6-8f41-0748a388694e" />
 
-![OutConnection](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/OutConnection.png)
 
-## Pathway Requester
+
+* In the outgoing signalbox, the correct destination signalbox must be selected for the outgoing connection. Then you have to go out and open the configuration again and then select the appropriate input connection (position) of the destination signal box.
+
+<img alt="image" src="https://github.com/user-attachments/assets/b5232bf4-1efc-4dff-97fa-371e4368cadc" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/99a06791-9eab-4d64-88f3-fe0266463f2b" />
+
+</details>
+
+---
+
+<details>
+<summary> <h2>Pathway Requester</h2> </summary>
+
 See [Pathway Requester](https://github.com/MrTroble/Open-Signals/wiki/Pathway-Requester) for more informations.
 
-## Railroad Crossing
-A timer can be set for level crossings, which delays the signals from moving. Values between 0 and 60 seconds can be set. If there are several level crossings with different times in a route, the longest time is assumed.
+</details>
 
-![Railroad Crossing](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/RailroadCrossing.png)
-
-## Pathway Costs
-With additional pathwaycosts you can manipulate paths to manual control a prefer path. Lower costs will favor a path and higher costs will prevent a path.
-
-## Define presignals (distant signals)
-On a main signal you can select distant signals for this, which show the equivalent signal aspect. Distant signal will also show the equivalent signal aspect if there is a path over it.
-
-## Overlap (pass-through safety way)
-With "overlap" you select a tile until the overlap should go.
-
-With "Overlap reset" you can select a redstone input block which triggers the reset of the overlap after the "overlap reset-time" in seconds.
-
-![Overlap](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_config_overlap.png)
-![Overlap](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_overlap.png)
-
-The overlap is the yellow path behind the destination signal, for safety purposes.
+</details>
