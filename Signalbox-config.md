@@ -245,12 +245,12 @@ It is also possible to reset a route in several parts (partial route resetting).
 <details>
 <summary> <h2>Signalling Block System (Inter-Signalbox-Pathways)</h2> </summary>
 
-Inter-Signalbox-Pathways are for pathways between signal boxes. There can exist several connections between signal boxes and several signal boxes can be linked together. This requires an outcoming connection in one signal box (yellow arrow for outgoing) and an incoming connection in another signal box (yellow arrow for incoming).
+Inter-Signalbox-Pathways are for pathways between signalboxes. There can exist several connections between signalboxes and several signalboxes can be linked together. This requires an outcoming connection in one signal box (yellow arrow for outgoing) and an incoming connection in another signalbox (yellow arrow for incoming).
 
 The following section describes how to set this.
 
-* The signalboxes must then be linked with each other using the Linking Tool. To do this, use SHIFT+click to save the target signal box to the tool and then link it normally to the start signal box.
-* In the incoming signalbox, a target signal must be selected for the incoming connection for the pathway to where it goes. To do this, the position x,y of the signal is selected in the signal box. The position of the signal can be obtained by clicking on a signal in the signal box on the right and the position is displayed at the top of the Info&Help bar.
+* The signalboxes must then be linked with each other using the Linking Tool. To do this, use SHIFT+click to save the target signalbox to the tool and then link it normally to the start signalbox.
+* In the incoming signalbox, a target signal must be selected for the incoming connection for the pathway to where it goes. To do this, the position x,y of the signal is selected in the signalbox. The position of the signal can be obtained by clicking on a signal in the signal box on the right and the position is displayed at the top of the Info&Help panel.
 
 <img alt="image" src="https://github.com/user-attachments/assets/b4552991-c39d-42c0-8550-d56804353ddf" />
 
