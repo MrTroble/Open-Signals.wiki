@@ -16,7 +16,7 @@ At 'Editor' you can edit the signalbox layout.
 
 The 'Operation' mode is for the normal operation of the signalbox.
 
-<img width="1412" height="951" alt="signalbox_default" src="https://github.com/user-attachments/assets/0127621f-89d1-4336-96ca-6c155926e9ed" />
+<img alt="signalbox_default" src="https://github.com/user-attachments/assets/0127621f-89d1-4336-96ca-6c155926e9ed" />
 
 ## How to use
 
