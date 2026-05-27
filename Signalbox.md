@@ -20,13 +20,10 @@ The 'Operation' mode is for the normal operation of the signalbox.
 
 ## How to use
 
-* [Create your signalbox](https://github.com/MrTroble/Open-Signals/wiki/Create-Signalbox)
+Here you can see, how to use your signalbox.\
+If you want to [operate with a signalbox](https://github.com/MrTroble/Open-Signals/wiki/Use-Signalbox), you previously need to:
 
-* [Use your signalbox](https://github.com/MrTroble/Open-Signals/wiki/Use-Signalbox)
-
-~~[Here](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout) is explained how you create a signal box layout.~~
-
-~~[Here](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config) it is explained which configuration options you have and how to configure a signalbox to operation correctly.~~
-
-~~And [here](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-operating) is explained how to operate with the signalbox.~~
+1. [Draw a signalbox layout](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-layout)
+2. [Link all signals and RedstoneIO](https://github.com/MrTroble/Open-Signals/wiki/How-to-link)
+3. [Configure your signalbox](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config)
 
