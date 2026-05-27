@@ -8,7 +8,7 @@ Our signalboxes are more like an electronic interlocking to provide an easy inte
 
 ## Signalbox
 
-This is the default view of the signalbox. Also the view how to use the signalbox later.
+You can see here the default view of the signalbox. This is also the view how to operate with the signalbox.
 
 At 'Linking' you can see a list with all linked signals and Redstone IO (for switches and sensors). There you can also delete individual links.
 
