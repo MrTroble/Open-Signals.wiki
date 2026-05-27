@@ -201,9 +201,9 @@ have no further settings.
 
 </details>
 
-</details>
-
 ---
+
+</details>
 
 ---
 
