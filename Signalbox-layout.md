@@ -80,7 +80,7 @@ An at-grade crossing can be build with the crossing element. A grade-seperated c
 > Our system allows you to adapt the signalbox according to individual requirements. We point out that only simpler things are presented and shown here. You can also represent more complex circumstances. However, not everything is possible, because the system can not take into consideration every single case.
 
 > [!TIP]
-> Be creative and experiment with your ideas.
+> Be creative and experiment with your ideas. It is not every edge case possible, but you may can find with redstone logic ways to make them work.
 
 > [!WARNING]
 > Because Minecraft has limited storage capacity, it is not recommended to use the entire tiles layout.
