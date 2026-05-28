@@ -4,7 +4,11 @@ By default, there are the **Signal Placer** and the **Sign Placer** items in the
 ![Signal Placer](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/placementtool.png)
 ![Sign Placer](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signplacementtool.png)
 
-## Configure signal
+---
+
+<details>
+<summary> <h2>Configure Signal</h2> </summary>
+
 To configure the signal, you can Shift+right-click on the floor with the item in your hand to open the GUI.
 
 ![Signal Placer GUI](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signplacer.png)
@@ -20,7 +24,12 @@ On the right side there is a preview of the configured signal. If you hold down 
 
 In the drop-down menus you have a search function at the top.
 
-## Place signal
+</details>
+
+---
+
+<details>
+<summary> <h2>Place signal</h2> </summary>
 
 ![Signal](https://github.com/Jeronimo97/Stuff/blob/main/girsignals/media/signal_world.PNG)
 
@@ -28,8 +37,15 @@ When you have finished configuring the signal, you can close the GUI with ESC an
 
 If the signal can have a name, you can always change it afterwards. To do this, hold the [manipulator item](https://github.com/MrTroble/Open-Signals/wiki/Manipulator-Item) in your hand and click on the lowest block of the signal.
 
-## Control signal
+</details>
+
+---
+
+<details>
+<summary> <h2>Control signal</h2> </summary>
 
 To control the signal, you have to [link](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Linking-Tool) it to a [signal controller](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signal-Controller) or a [signalbox/interlocking](https://github.com/German-Immersive-Railroading-Community/GIRSignals/wiki/Signalbox).
+
+</details>
 
 
