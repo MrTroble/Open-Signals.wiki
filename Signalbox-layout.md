@@ -64,7 +64,7 @@ You can create a switch by placing a straight path and a diagonal path at the sa
 <img alt="image" src="https://github.com/user-attachments/assets/b0e5cd87-d17c-43e6-ba29-ec1113305a13" />
 
 ### <ins>Main signal with shunting possibility</ins>
-If you want to create a main signal with shunting possibility, you need to place a main signal and a shunting signal at the same tile. Because the normal pathway and the shunting pathways are separeted systems.
+If you want to create a main signal with shunting possibility, you need to place a main signal and a shunting signal at the same tile. Because the normal pathway and the shunting pathways are separeted systems. (You will also need to associate the 'main signal with shunting possibility' to the main signal and the shunting signal.)
 
 ### <ins>Main signal with distant possibility</ins>
 If you want to have a multi-section signal, it is sufficient to only place a main signal in the grid. It has also distant funtion.
