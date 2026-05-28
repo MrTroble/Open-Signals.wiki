@@ -7,7 +7,8 @@ With the Signal Bridge Configurator item you can configurate and create signalbr
 ## Create signalbridge
 First you need to shift + rightclick on a block to open the gui.
 
-### Edit Mode
+<details>
+<summary> <h3>Edit Mode</h3> </summary>
 
 In Edit mode you can create your custom bridge in the center grid. Therefor you have at the left a drow down menu with several categories. Then you need to select a block with left click and place them with left click into the grid.
 
@@ -15,7 +16,12 @@ Now with ctrl + rightclick you have to select the "starting block" which is gett
 
 ![Signalbridge Edit Mode](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbridge_gui_editmode.png)
 
-### Preview Mode
+---
+
+</details>
+
+<details>
+<summary> <h3>Preview mode</h3> </summary>
 
 In Preview Mode you now can add signals to the bridge. With the + on the left side you can create a new signal, but not every signal is compatible. This works the same as the [Signal Placer](https://github.com/MrTroble/Open-Signals/wiki/Signal-Placer).
 
@@ -42,6 +48,10 @@ With Add/Edit you can add your signal to your bridge an change its position with
 * z+ / z- change the position forwards and backwards
 
 ![Signalbridge Edit Mode](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbridge_gui_previewmode_editsignal.png)
+
+</details>
+
+---
 
 ## Contentpack implementation
 
