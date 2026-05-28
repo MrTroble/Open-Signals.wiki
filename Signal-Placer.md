@@ -1,5 +1,5 @@
 With the **Signal Placer item** you can configure a signal of your choice and then place it in the world.
-By default, there are the **Signal Placer** and the **Sign Placer** items in the mod. If you have ContentPacks installed, there may also be items for each.
+By default, there are the **Signal Placer** and the **Sign Placer** items in the mod. If you have ContentPacks installed, there are maybe additional items for each pack.
 
 ![Signal Placer](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/placementtool.png)
 ![Sign Placer](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signplacementtool.png)
