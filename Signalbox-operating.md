@@ -22,6 +22,8 @@ Our signalbox operate on the **principle of start and destination input**. So to
 <details>
 <summary> <h4>Type of pathways</h4> </summary>
 
+There are different types of pathways. In general you can set pathways only between signals of equal path type.
+
 A distinction is made between normal drive pathways (1 - 8) and shunting pathways (9 - 20) and direct-traffic-control pathways (7 - 8, 15 - 16, 21 - 24):
 1. main signal to main signal
 2. main signal to buffer stop
