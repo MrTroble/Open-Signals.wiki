@@ -39,8 +39,8 @@ A distinction is made between normal drive pathways (1 - 8) and shunting pathway
 12. shunting signal to shunting holding signal
 13. shunting signal to another signalbox (NOT POSSIBLE)
 14. shunting signal to dead signal
-15. shunting signal to Ne1 (direct traffic control)
-16. shunting signal to Ne5 (direct traffic control)
+15. shunting signal to Ne1 (direct traffic control) (NOT POSSIBLE)
+16. shunting signal to Ne5 (direct traffic control) (NOT POSSIBLE)
 17. main signal with shunting signal to main signal with shunting signal (here you can select between drive pathway and shunting pathway)
 18. main signal with shunting signal to shunting signal
 19. shunting signal to main signal with shunting signal
