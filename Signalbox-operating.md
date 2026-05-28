@@ -7,17 +7,50 @@ Here you will find, how you can operate with the signalbox after you have [drawn
 <details>
 <summary> <h2>Routing</h2> </summary>
 
-To set a route, first select the start signal and then the destination signal of the desired route with left click. If there is a connection, the route will be set (it will turn green). Then all switches and signals will be set to the defined position. It is not possible to skip signals of the same type. It must be set from signal to signal.
+Our signalbox operate on the **principle of start and destination input**. So to set a pathway, first select the start signal and then the destination signal of the desired route with left-click. If there is a possible connection, the pathway will be set (it will turn green) and all switches and (shunting) signals in this pathway will be set to the defined position. It is not possible to skip signals of the same type (unless it was explicitly permitted for this signal).
 
-A distinction is made between train routes and shunting routes.
-Train routes can be set from main signal to main signal and to buffer stop. All blocking signals in the train route are also set.
-Shunting routes can be set from blocking signal to blocking signal or Ra10.
+* If [blocking and resetting](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#blocking--resetting-path-simple) is equipped, the pathway blocks as soon as a train occupies it (it turns red) and resets when the train leaves the section.
 
-If [blocking and resetting](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#blocking--resetting-path-simple) is set, the route blocks as soon as a train occupies it (it turns red) and resets when the train leaves the section.
+* Pathways can also be reset manually. To do this, right-click on the tile in front of the actual pathways-begin and then reset the pathway in the Info & Help panel.
 
-Routes can also be reset manually. To do this, right-click on the tile in front of the actual route and then reset the route in the Info & Help panel.
+* A pathway can be set once and then you can save another pathway from the starting signal to the same or a other destination signal.
 
-![Info and help panel](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/Counter.png)
+* With the yellow arrows you can set pathways between two signalboxes (intersignalbox pathway).
+
+<img alt="image" src="https://github.com/user-attachments/assets/d0415f07-f4fa-40f0-8147-d34d8b051525" />
+
+<details>
+<summary> <h4>Type of pathways</h4> </summary>
+
+A distinction is made between normal drive pathways (1 - 8) and shunting pathways (9 - 20) and direct-traffic-control pathways (7 - 8, 15 - 16, 21 - 24):
+1. main signal to main signal
+2. main signal to buffer stop
+3. main signal to shunting signal (NOT POSSIBLE)
+4. main signal to shunting holding signal (NOT POSSIBLE)
+5. main signal to another signalbox
+6. main signal to dead signal
+7. main signal to Ne1 (direct traffic control)
+8. main signal to Ne5 (direct traffic control)
+9. shunting signal to main signal (NOT POSSIBLE)
+10. shunting signal to buffer stop
+11. shunting signal to shunting signal
+12. shunting signal to shunting holding signal
+13. shunting signal to another signalbox (NOT POSSIBLE)
+14. shunting signal to dead signal
+15. shunting signal to Ne1 (direct traffic control)
+16. shunting signal to Ne5 (direct traffic control)
+17. main signal with shunting signal to main signal with shunting signal (here you can select between drive pathway and shunting pathway)
+18. main signal with shunting signal to shunting signal
+19. shunting signal to main signal with shunting signal
+20. main signal with shunting signal to shunting holding signal
+21. Ne1 to Ne1 (direct traffic control)
+22. Ne1 to Ne5 (direct traffic control)
+23. Ne5 to Ne1 (direct traffic control)
+24. Ne5 to Ne5 (direct traffic control)
+
+<img alt="image" src="https://github.com/user-attachments/assets/3870de0d-09f3-4cee-9f10-85326af44bc2" />
+
+</details>
 
 </details>
 
