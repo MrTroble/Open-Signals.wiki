@@ -100,8 +100,8 @@ With right-click or the 'Back' button you can close the configuration window.
 
 <img alt="image" src="https://github.com/user-attachments/assets/f4cbe6d6-4ae7-4d92-b2a9-7c9ae2686f2d" />
 
-1. **Redstone Output:** This gives out a redstone signal at the associated [redstone output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) as soon as it is activated, through an active pathway. E.g. for switches. The redstone output can also control other things, there are no limits to your creativity.
-2. **Blocking & Resetting:** This 'reads' a redstone signal from [Redstone inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input), which are used for blocking and resetting pathways. A pathway can have several states:
+1. **Redstone Output:** This gives out a redstone signal at the associated [Redstone Output](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Output) as soon as it is activated, through an active pathway. E.g. for switches. The redstone output can also control other things, there are no limits to your creativity.
+2. **Blocking & Resetting:** This 'gets' a redstone signal from [Redstone Inputs](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input), which are used for blocking and resetting pathways. A pathway can have several states:
     * Either it is not set, then it and the contained elements are not active and the signals show stop.
     * The route is set, but not occupied by a train (**free**). Then it and the contained elements are active and the signals show drive.
     * The route is set and occupied with a train (**blocked**). Then it and the contained elements are active, but the start signal shows stop.
