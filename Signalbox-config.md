@@ -76,7 +76,7 @@ With right-click or the 'Back' button you can close the configuration window.
 
 <img alt="image" src="https://github.com/user-attachments/assets/450f7685-d72a-4710-8f12-1c326e48479f" />
 
-1. **Signal:** Here you can select your associated (distant) signal from the dropdown menu (There is also a searchbar).\
+1. **Signal:** Here you can select your associated (distant) signal from the dropdown menu (There is also a searchbar).
 2. **Signal repeater:** Says, if the distant signal should be a distant repeater signal.
 
 </details>
@@ -88,7 +88,7 @@ With right-click or the 'Back' button you can close the configuration window.
 
 <img alt="image" src="https://github.com/user-attachments/assets/42efac21-8018-491f-ac9a-6182f91591a7" />
 
-1. **Signal:** Here you can select your associated (distant) signal from the dropdown menu (There is also a searchbar).\
+1. **Signal:** Here you can select your associated (distant) signal from the dropdown menu (There is also a searchbar).
 2. **Can be skipped:** [Advanced] Says, if the signal should be skippable.
 
 </details>
