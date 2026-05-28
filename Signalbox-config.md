@@ -210,33 +210,63 @@ have no further settings.
 <details>
 <summary> <h2>Features</h2> </summary>
 
+Here are some features of the signalbox explained.
+
 <details>
-<summary> <h2>Blocking & Resetting</h2> </summary>
+<summary> <h2>Blocking & Resetting path (simple)</h2> </summary>
 
-To block a route ***[B]***, ideally there must be a blocking point on the first tile after the start signal. For this you have to set the corresponding redstone input as blocking. This will then block the entire route up to the destination signal.
+The core element of the signalbox is the ability to block and reset a pathway.
 
-***
+To do that, you will need a [Redstone Input block](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) or [Combined Redstone Input block](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input). The [Redstone Input block](https://github.com/MrTroble/Open-Signals/wiki/Redstone-Input) is a simple variant, it will block or reset as soon as the train drive on it. The [Combined Redstone Input block](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input) is more advanced. It will block as soon as the train drives on it and will reset as soon as the train has leaved it.\
+**<ins>TIP:</ins>** We recommend to use the [Combined Redstone Input](https://github.com/MrTroble/Open-Signals/wiki/Combined-Redstone-Input).
 
-It is also possible to keep a route or a partial route blocked by permanently triggering a redstone input, e.g. when a train or wagon stops on a sensor. Then the part is not automatically resetted by a resetting point. This can be helpful when trains or train parts are parked.
+In our test setup we have the main signal 1, 2 and 3 as well as the 'end' of our signalbox.
+* At **1** we want to block the first pathway from signal 1 to 2.
+* At **2** we want to reset the first pathway and block the second pathway from signal 2 to 3.
+* At **3** we want to reset the second pathway and block the third pathway from signal 3 to End.
+* At **End** we want to reset the third pathway.
 
-***
+So we placed a Combined Redstone Input shortly after each signal and at the end.
 
-A route can also be resetted ***[R]***. To do this, a resetting point must be located one tile before the destination signal in order to reset all elements that are still active. The train has then left the section and is free for the next train and a new route can be set.
+Next we need to link each signal and Combined Redstone Input to the signalbox.
 
-***
+<img alt="image" src="https://github.com/user-attachments/assets/0ec5d8bb-f7cb-4bb9-8f7d-d59b900bf282" />
 
-It is also possible to reset a route in several parts (partial route resetting). In this case, a route is resetted up to the respective resetting point, which can be located in the middle of the route.
+There we draw our layout. With tracks and signal 1, 2 and 3 as well as the black arrow as our 'end of signalbox'. So we can set a pathway from signal 1 to 2, a pathway from signal 2 to 3 and a pathway from signal 3 to end.
 
-![BlockingAndResetting](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_blocking_resetting.png)
-![BlockingAndResetting1](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path1.png)
-![BlockingAndResetting2](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path2.png)
-![BlockingAndResetting3](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path3.png)
-![BlockingAndResetting4](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path4.png)
-![BlockingAndResetting5](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path5.png)
-![BlockingAndResetting6](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path6.png)
-![BlockingAndResetting7](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path7.png)
-![BlockingAndResetting8](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/signalbox_path8.png)
-![Station](https://raw.githubusercontent.com/Jeronimo97/OpenSignalsWebAssets/main/assets/station.png)
+The best way to block a pathway is behind the current starting signal and to reset it is before the desired destination signal. In the example is **'B'** for blocking a pathway and **'R'** for resetting it. In our signalbox we have **'B'** and **'R'** separated, but the Combined Redstone Input in the world combines the **'B'** and **'R'** to one block.
+
+<img alt="image" src="https://github.com/user-attachments/assets/a3c04662-1f96-40ed-bc9e-0652545cb385" />
+
+ If we have all signals, blocking and resetting configured, we can set the pathway and drive with our train. When we pass a signal, the next pathway will be blocked and the current signal changed to stop light. When we fully passes the signal the previous pathway will be reset.
+
+<img alt="image" src="https://github.com/user-attachments/assets/deee0da3-5f0a-4d70-b2e2-7ad43ea88f1b" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/3fd98b11-9dbe-4301-90a2-af56c120efc6" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/4a0a4ddb-dfd4-4297-87a1-7d61b4cba965" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/59a45cf6-e8a0-4938-ae97-bbfc59cddd7d" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/444c5a8c-b816-449f-8f0b-7b30eef81a15" />
+
+
+</details>
+
+---
+
+<details>
+<summary> <h2>Blocking & Resetting path (advanced)</h2> </summary>
+
+You are also be able to create more complex situations with blocking and resetting, like the following station.
+
+There are some rules about blocking and resetting:
+1. A blocking point blocks the full free pathway between two (main) signals in same direction.
+2. A resetting point resets the previous path up to that point. So if there were resetting points in the middle of the pathway (like from signals of the opposite direction), they will partial-reset the pathway up to that point.
+3. A blocking point where a train 'is parking overhead' (so the blocking point is permanently triggered) ensurses that the (partial-)pathway can not be resetted. This is helpful for shunting and some rolling stock have been left on the track, so the track is still blocked.
+4. Only a shunting pathway can always be set on (partially) blocked tracks but not a normal pathway.
+
+<img alt="image" src="https://github.com/user-attachments/assets/321e4642-1123-4dce-92c3-7aebd77179da" />
 
 </details>
 
