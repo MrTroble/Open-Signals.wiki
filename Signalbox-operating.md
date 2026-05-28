@@ -8,7 +8,7 @@ A distinction is made between train routes and shunting routes.
 Train routes can be set from main signal to main signal and to buffer stop. All blocking signals in the train route are also set.
 Shunting routes can be set from blocking signal to blocking signal or Ra10.
 
-If [blocking and resetting](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#redstone-inputs-blocking--resetting) is set, the route blocks as soon as a train occupies it (it turns red) and resets when the train leaves the section.
+If [blocking and resetting](https://github.com/MrTroble/Open-Signals/wiki/Signalbox-config#blocking--resetting-path-simple) is set, the route blocks as soon as a train occupies it (it turns red) and resets when the train leaves the section.
 
 Routes can also be reset manually. To do this, right-click on the tile in front of the actual route and then reset the route in the Info & Help panel.
 
