@@ -12,6 +12,9 @@ Welcome to the Open Signals Wiki!
 If you encounter any bugs or have any requests, feel free to open an [issue](https://github.com/MrTroble/Open-Signals/issues). Alternatively on our [Discord](https://discord.gg/Um97SHnrYp). The mod is still a work in progress, so problems may occur. If you find a problem, let us know, as we don't know all the bugs either.
 Always make a backup of the world when updating.
 
+## Known incompatible mods
+The **LoliASM** and **FerriteCore** mods are incompatible with OpenSignals, because they brake our optimized model loading logic, which leads to drastically increased loading times. We don't recommened using these mods. Use at your own risk!
+
 ## Features
 * adds a lot of commonly used german signal systems
 * Signals can be controlled by
